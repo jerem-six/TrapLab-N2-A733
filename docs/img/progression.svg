@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 452" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Writing speed by engine stage">
+<rect width="900" height="452" rx="10" fill="#ffffff"/>
+<text x="28.0" y="38.0" font-size="20" fill="#1d1f23" text-anchor="start" font-weight="600">Writing speed by engine stage</text>
+<text x="28.0" y="60.0" font-size="13.5" fill="#5d6470" text-anchor="start" font-weight="400">Tokens per second while writing, same prompt. Prompt reading excluded.</text>
+<line x1="330.0" y1="82.0" x2="330.0" y2="404.0" stroke="#e3e6ea" stroke-width="1"/>
+<text x="330.0" y="424.0" font-size="12.5" fill="#5d6470" text-anchor="middle" font-weight="400">0</text>
+<line x1="480.0" y1="82.0" x2="480.0" y2="404.0" stroke="#e3e6ea" stroke-width="1"/>
+<text x="480.0" y="424.0" font-size="12.5" fill="#5d6470" text-anchor="middle" font-weight="400">0.5</text>
+<line x1="630.0" y1="82.0" x2="630.0" y2="404.0" stroke="#e3e6ea" stroke-width="1"/>
+<text x="630.0" y="424.0" font-size="12.5" fill="#5d6470" text-anchor="middle" font-weight="400">1</text>
+<line x1="780.0" y1="82.0" x2="780.0" y2="404.0" stroke="#e3e6ea" stroke-width="1"/>
+<text x="780.0" y="424.0" font-size="12.5" fill="#5d6470" text-anchor="middle" font-weight="400">1.5</text>
+<text x="28.0" y="107.0" font-size="14.5" fill="#1d1f23" text-anchor="start" font-weight="600">Original engine</text>
+<text x="28.0" y="124.0" font-size="11.5" fill="#5d6470" text-anchor="start" font-weight="400">first correct version, attention kept in RAM, 17 tokens</text>
+<path d="M330,96h43.2q4,0 4,4v18q0,4 -4,4h-43.2z" fill="#257de0"/>
+<text x="386.2" y="114.0" font-size="14.5" fill="#1d1f23" text-anchor="start" font-weight="600">0.157</text>
+<text x="28.0" y="159.0" font-size="14.5" fill="#1d1f23" text-anchor="start" font-weight="600">Merged reference engine</text>
+<text x="28.0" y="176.0" font-size="11.5" fill="#5d6470" text-anchor="start" font-weight="400">two fast cores, first cooling, 441 s, stopped by heat</text>
+<path d="M330,148h327.2q4,0 4,4v18q0,4 -4,4h-327.2z" fill="#257de0"/>
+<text x="670.2" y="166.0" font-size="14.5" fill="#1d1f23" text-anchor="start" font-weight="600">1.104</text>
+<text x="28.0" y="211.0" font-size="14.5" fill="#1d1f23" text-anchor="start" font-weight="600">Corrected follow-up engine</text>
+<text x="28.0" y="228.0" font-size="11.5" fill="#5d6470" text-anchor="start" font-weight="400">faster attention and output layer, new cooling, 30 min</text>
+<path d="M330,200h401.3q4,0 4,4v18q0,4 -4,4h-401.3z" fill="#257de0"/>
+<text x="744.3" y="218.0" font-size="14.5" fill="#1d1f23" text-anchor="start" font-weight="600">1.351</text>
+<text x="28.0" y="263.0" font-size="14.5" fill="#1d1f23" text-anchor="start" font-weight="600">First eight-core split</text>
+<text x="28.0" y="280.0" font-size="11.5" fill="#5d6470" text-anchor="start" font-weight="400">slow cores take one uncached expert, one pass</text>
+<path d="M330,252h452.7q4,0 4,4v18q0,4 -4,4h-452.7z" fill="#257de0"/>
+<text x="795.7" y="270.0" font-size="14.5" fill="#1d1f23" text-anchor="start" font-weight="600">1.522</text>
+<text x="28.0" y="315.0" font-size="14.5" fill="#1d1f23" text-anchor="start" font-weight="600">8-core engine, one hour</text>
+<text x="28.0" y="332.0" font-size="11.5" fill="#5d6470" text-anchor="start" font-weight="400">two uncached experts and the attention gate</text>
+<path d="M330,304h462.9q4,0 4,4v18q0,4 -4,4h-462.9z" fill="#257de0"/>
+<text x="805.9" y="322.0" font-size="14.5" fill="#1d1f23" text-anchor="start" font-weight="600">1.556</text>
+<text x="28.0" y="367.0" font-size="14.5" fill="#1d1f23" text-anchor="start" font-weight="600">8-core engine, best pass</text>
+<text x="28.0" y="384.0" font-size="11.5" fill="#5d6470" text-anchor="start" font-weight="400">same engine, one pass</text>
+<path d="M330,356h473.7q4,0 4,4v18q0,4 -4,4h-473.7z" fill="#257de0"/>
+<text x="816.7" y="374.0" font-size="14.5" fill="#1d1f23" text-anchor="start" font-weight="600">1.592</text>
+<text x="780.0" y="442.0" font-size="12" fill="#5d6470" text-anchor="end" font-weight="400">tokens per second</text>
+</svg>

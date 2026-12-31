@@ -1,0 +1,24 @@
+{
+ "args": {
+  "out": "cooling/longcheck/run",
+  "duration": 2400.0,
+  "context": 1391,
+  "ids": "reference/prompt.ids",
+  "reference": "cooling/longcheck/new_engine.log",
+  "abort_temp": 80.0,
+  "before": 5.0,
+  "after": 30.0,
+  "cache": 5000,
+  "segments": 1,
+  "check": false
+ },
+ "prompt_tokens": 68,
+ "steps_per_segment": 1323,
+ "env": {
+  "N2_POLICY": "1",
+  "N2_PREFAULT": "0",
+  "OMP_NUM_THREADS": "2",
+  "OMP_PROC_BIND": "true"
+ },
+ "engine_sha256": "352114a344c745d12d96c4c187f544ecb73dabebb03ee12f2b52281d13284caf"
+}

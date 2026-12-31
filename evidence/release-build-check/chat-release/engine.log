@@ -1,0 +1,368 @@
+0.457 0 open and state: 0.10 s, peak 153 MB
+0.457 0 visit  0 layer  0: load 0.02 attn 0.08 moe 0.24 total 0.33 s, peak 300 MB
+0.769 0 visit  1 layer  1: load 0.02 attn 0.07 moe 0.23 total 0.31 s, peak 457 MB
+1.170 0 visit  2 layer  2: load 0.02 attn 0.11 moe 0.28 total 0.40 s, peak 596 MB
+1.496 0 visit  3 layer  3: load 0.02 attn 0.07 moe 0.24 total 0.32 s, peak 755 MB
+1.807 0 visit  4 layer  4: load 0.02 attn 0.07 moe 0.23 total 0.32 s, peak 918 MB
+2.193 0 visit  5 layer  5: load 0.02 attn 0.11 moe 0.26 total 0.39 s, peak 1087 MB
+2.599 0 visit  6 layer  6: load 0.03 attn 0.08 moe 0.29 total 0.40 s, peak 1780 MB
+3.104 0 visit  7 layer  7: load 0.03 attn 0.08 moe 0.40 total 0.51 s, peak 2550 MB
+3.517 0 visit  8 layer  8: load 0.03 attn 0.08 moe 0.30 total 0.41 s, peak 3276 MB
+4.057 0 visit  9 layer  9: load 0.03 attn 0.08 moe 0.43 total 0.54 s, peak 3977 MB
+4.644 0 visit 10 layer 10: load 0.03 attn 0.08 moe 0.47 total 0.58 s, peak 4732 MB
+5.125 0 visit 11 layer 11: load 0.03 attn 0.08 moe 0.37 total 0.49 s, peak 5430 MB
+5.544 0 visit 12 layer 12: load 0.03 attn 0.08 moe 0.30 total 0.41 s, peak 6093 MB
+5.954 0 visit 13 layer 13: load 0.03 attn 0.08 moe 0.31 total 0.41 s, peak 6829 MB
+6.437 0 visit 14 layer 14: load 0.03 attn 0.14 moe 0.32 total 0.48 s, peak 7573 MB
+6.876 0 visit 15 layer 15: load 0.03 attn 0.08 moe 0.33 total 0.43 s, peak 8272 MB
+7.300 0 visit 16 layer 16: load 0.03 attn 0.08 moe 0.32 total 0.43 s, peak 8597 MB
+7.576 0 visit 17 layer 17: load 0.03 attn 0.08 moe 0.16 total 0.27 s, peak 8697 MB
+7.851 0 visit 18 layer  6: load 0.00 attn 0.08 moe 0.17 total 0.28 s, peak 8719 MB
+8.213 0 visit 19 layer  7: load 0.00 attn 0.08 moe 0.25 total 0.36 s, peak 8737 MB
+8.487 0 visit 20 layer  8: load 0.00 attn 0.08 moe 0.16 total 0.27 s, peak 8752 MB
+8.764 0 visit 21 layer  9: load 0.00 attn 0.08 moe 0.16 total 0.28 s, peak 8762 MB
+9.082 0 visit 22 layer 10: load 0.00 attn 0.08 moe 0.20 total 0.32 s, peak 8771 MB
+9.388 0 visit 23 layer 11: load 0.00 attn 0.11 moe 0.16 total 0.30 s, peak 8783 MB
+9.665 0 visit 24 layer 12: load 0.00 attn 0.08 moe 0.17 total 0.28 s, peak 8803 MB
+9.940 0 visit 25 layer 13: load 0.00 attn 0.08 moe 0.16 total 0.27 s, peak 8814 MB
+10.291 0 visit 26 layer 14: load 0.00 attn 0.08 moe 0.24 total 0.35 s, peak 8823 MB
+10.588 0 visit 27 layer 15: load 0.00 attn 0.08 moe 0.18 total 0.29 s, peak 8831 MB
+10.883 0 visit 28 layer 16: load 0.00 attn 0.08 moe 0.18 total 0.30 s, peak 8842 MB
+11.257 0 visit 29 layer 17: load 0.00 attn 0.08 moe 0.26 total 0.37 s, peak 8870 MB
+11.552 0 visit 30 layer  6: load 0.00 attn 0.08 moe 0.18 total 0.30 s, peak 8882 MB
+11.844 0 visit 31 layer  7: load 0.00 attn 0.08 moe 0.18 total 0.29 s, peak 8890 MB
+12.120 0 visit 32 layer  8: load 0.00 attn 0.08 moe 0.16 total 0.28 s, peak 8896 MB
+12.436 0 visit 33 layer  9: load 0.00 attn 0.11 moe 0.16 total 0.31 s, peak 8906 MB
+12.763 0 visit 34 layer 10: load 0.00 attn 0.08 moe 0.22 total 0.33 s, peak 8915 MB
+13.048 0 visit 35 layer 11: load 0.00 attn 0.08 moe 0.16 total 0.28 s, peak 8925 MB
+13.428 0 visit 36 layer 12: load 0.00 attn 0.08 moe 0.27 total 0.38 s, peak 8934 MB
+13.720 0 visit 37 layer 13: load 0.00 attn 0.08 moe 0.17 total 0.29 s, peak 8948 MB
+13.997 0 visit 38 layer 14: load 0.00 attn 0.08 moe 0.17 total 0.28 s, peak 8965 MB
+14.356 0 visit 39 layer 15: load 0.00 attn 0.08 moe 0.24 total 0.35 s, peak 8984 MB
+14.705 0 visit 40 layer 16: load 0.00 attn 0.08 moe 0.24 total 0.35 s, peak 9011 MB
+15.072 0 visit 41 layer 17: load 0.00 attn 0.08 moe 0.25 total 0.37 s, peak 9071 MB
+15.429 0 visit 42 layer 18: load 0.02 attn 0.07 moe 0.27 total 0.36 s, peak 9188 MB
+15.732 0 visit 43 layer 19: load 0.02 attn 0.07 moe 0.22 total 0.30 s, peak 9322 MB
+16.084 0 visit 44 layer 20: load 0.02 attn 0.07 moe 0.27 total 0.35 s, peak 9461 MB
+16.481 0 visit 45 layer 21: load 0.02 attn 0.07 moe 0.32 total 0.40 s, peak 9603 MB
+16.776 0 visit 46 layer 22: load 0.02 attn 0.07 moe 0.21 total 0.29 s, peak 9744 MB
+17.085 0 visit 47 layer 23: load 0.02 attn 0.07 moe 0.22 total 0.31 s, peak 9895 MB
+17.295 0 N3 rot 0.327 hit 2.516 miss 7.723 act 0.395 router 0.210 head 0.210 attention 3.924 mix+gates 0.828
+17.297 0 prompt: 68 tokens in 17.19 s
+17.297 0 token 0: id 32 logit 28.3514
+18.178 0 HEAD fast: rescored 1 of 98304 rows, widest limit 3.1727, limit violations 0
+18.179 0 N3 rot 0.010 hit 0.253 miss 0.128 act 0.007 router 0.005 head 0.261 attention 0.159 mix+gates 0.027
+18.179 0 cache policy 1: hits 1372 misses 2521
+18.179 0 step 1: 0.88 s
+18.179 0 token 1: id 166786 logit 28.1987
+18.870 0 HEAD fast: rescored 1 of 98304 rows, widest limit 1.9356, limit violations 0
+18.871 0 N3 rot 0.010 hit 0.267 miss 0.122 act 0.007 router 0.009 head 0.041 attention 0.179 mix+gates 0.027
+18.871 0 cache policy 1: hits 282 misses 102
+18.871 0 step 2: 0.69 s
+18.871 0 token 2: id 33912 logit 26.4562
+19.553 0 HEAD fast: rescored 3 of 98304 rows, widest limit 2.9319, limit violations 0
+19.554 0 N3 rot 0.010 hit 0.253 miss 0.117 act 0.007 router 0.005 head 0.041 attention 0.146 mix+gates 0.027
+19.554 0 cache policy 1: hits 293 misses 91
+19.554 0 step 3: 0.68 s
+19.554 0 token 3: id 162835 logit 27.6613
+20.175 0 HEAD fast: rescored 1 of 98304 rows, widest limit 2.8087, limit violations 0
+20.176 0 N3 rot 0.010 hit 0.252 miss 0.113 act 0.007 router 0.005 head 0.041 attention 0.142 mix+gates 0.027
+20.176 0 cache policy 1: hits 279 misses 105
+20.176 0 step 4: 0.62 s
+20.176 0 token 4: id 152591 logit 28.6696
+20.838 0 HEAD fast: rescored 1 of 98304 rows, widest limit 2.8846, limit violations 0
+20.839 0 N3 rot 0.010 hit 0.263 miss 0.114 act 0.007 router 0.005 head 0.041 attention 0.151 mix+gates 0.027
+20.839 0 cache policy 1: hits 277 misses 107
+20.839 0 step 5: 0.66 s
+20.839 0 token 5: id 149920 logit 29.0457
+21.450 0 HEAD fast: rescored 1 of 98304 rows, widest limit 2.8610, limit violations 0
+21.451 0 N3 rot 0.010 hit 0.261 miss 0.102 act 0.007 router 0.005 head 0.042 attention 0.143 mix+gates 0.027
+21.451 0 cache policy 1: hits 292 misses 92
+21.451 0 step 6: 0.61 s
+21.451 0 token 6: id 149876 logit 28.9159
+22.107 0 HEAD fast: rescored 1 of 98304 rows, widest limit 2.9390, limit violations 0
+22.108 0 N3 rot 0.010 hit 0.264 miss 0.096 act 0.007 router 0.005 head 0.041 attention 0.147 mix+gates 0.027
+22.108 0 cache policy 1: hits 289 misses 95
+22.108 0 step 7: 0.66 s
+22.108 0 token 7: id 158466 logit 28.1674
+22.759 0 HEAD fast: rescored 1 of 98304 rows, widest limit 3.2898, limit violations 0
+22.760 0 N3 rot 0.010 hit 0.281 miss 0.068 act 0.007 router 0.005 head 0.041 attention 0.146 mix+gates 0.028
+22.761 0 cache policy 1: hits 293 misses 91
+22.761 0 step 8: 0.65 s
+22.761 0 token 8: id 154641 logit 28.2417
+23.371 0 HEAD fast: rescored 1 of 98304 rows, widest limit 3.1451, limit violations 0
+23.372 0 N3 rot 0.010 hit 0.267 miss 0.094 act 0.007 router 0.005 head 0.041 attention 0.142 mix+gates 0.027
+23.372 0 cache policy 1: hits 312 misses 72
+23.372 0 step 9: 0.61 s
+23.372 0 token 9: id 149882 logit 28.6889
+24.043 0 HEAD fast: rescored 1 of 98304 rows, widest limit 2.9168, limit violations 0
+24.044 0 N3 rot 0.010 hit 0.256 miss 0.116 act 0.007 router 0.005 head 0.041 attention 0.149 mix+gates 0.027
+24.044 0 cache policy 1: hits 296 misses 88
+24.044 0 step 10: 0.67 s
+24.044 0 token 10: id 149876 logit 29.7590
+24.713 0 HEAD fast: rescored 1 of 98304 rows, widest limit 3.3060, limit violations 0
+24.714 0 N3 rot 0.010 hit 0.275 miss 0.076 act 0.007 router 0.005 head 0.041 attention 0.150 mix+gates 0.027
+24.714 0 cache policy 1: hits 282 misses 102
+24.714 0 step 11: 0.67 s
+24.714 0 token 11: id 150534 logit 28.4183
+25.312 0 HEAD fast: rescored 1 of 98304 rows, widest limit 2.0698, limit violations 0
+25.313 0 N3 rot 0.010 hit 0.270 miss 0.083 act 0.007 router 0.005 head 0.041 attention 0.142 mix+gates 0.027
+25.314 0 cache policy 1: hits 307 misses 77
+25.314 0 step 12: 0.60 s
+25.314 0 token 12: id 1267 logit 20.6222
+25.956 0 HEAD fast: rescored 1 of 98304 rows, widest limit 3.5117, limit violations 0
+25.957 0 N3 rot 0.010 hit 0.281 miss 0.067 act 0.007 router 0.005 head 0.041 attention 0.147 mix+gates 0.028
+25.957 0 cache policy 1: hits 301 misses 83
+25.957 0 step 13: 0.64 s
+25.957 0 token 13: id 152432 logit 27.9308
+26.549 0 HEAD fast: rescored 2 of 98304 rows, widest limit 2.9920, limit violations 0
+26.550 0 N3 rot 0.010 hit 0.267 miss 0.077 act 0.007 router 0.005 head 0.041 attention 0.144 mix+gates 0.027
+26.551 0 cache policy 1: hits 310 misses 74
+26.551 0 step 14: 0.59 s
+26.551 0 token 14: id 149910 logit 28.2358
+27.208 0 HEAD fast: rescored 1 of 98304 rows, widest limit 2.9106, limit violations 0
+27.209 0 N3 rot 0.009 hit 0.250 miss 0.100 act 0.007 router 0.005 head 0.041 attention 0.145 mix+gates 0.027
+27.209 0 cache policy 1: hits 295 misses 89
+27.209 0 step 15: 0.66 s
+27.209 0 token 15: id 150151 logit 26.9911
+27.889 0 HEAD fast: rescored 1 of 98304 rows, widest limit 2.8949, limit violations 0
+27.890 0 N3 rot 0.010 hit 0.258 miss 0.101 act 0.007 router 0.005 head 0.041 attention 0.155 mix+gates 0.028
+27.890 0 cache policy 1: hits 271 misses 113
+27.890 0 step 16: 0.68 s
+27.890 0 token 16: id 149878 logit 28.7595
+28.488 0 HEAD fast: rescored 1 of 98304 rows, widest limit 3.3670, limit violations 0
+28.489 0 N3 rot 0.010 hit 0.283 miss 0.063 act 0.007 router 0.005 head 0.041 attention 0.143 mix+gates 0.027
+28.490 0 cache policy 1: hits 280 misses 104
+28.490 0 step 17: 0.60 s
+28.490 0 token 17: id 154441 logit 26.0769
+29.118 0 HEAD fast: rescored 1 of 98304 rows, widest limit 3.5483, limit violations 0
+29.119 0 N3 rot 0.010 hit 0.289 miss 0.047 act 0.007 router 0.005 head 0.041 attention 0.147 mix+gates 0.027
+29.119 0 cache policy 1: hits 315 misses 69
+29.119 0 step 18: 0.63 s
+29.119 0 token 18: id 166786 logit 26.4179
+29.720 0 HEAD fast: rescored 1 of 98304 rows, widest limit 2.0931, limit violations 0
+29.722 0 N3 rot 0.010 hit 0.277 miss 0.077 act 0.007 router 0.005 head 0.041 attention 0.144 mix+gates 0.027
+29.722 0 cache policy 1: hits 318 misses 66
+29.722 0 step 19: 0.60 s
+29.722 0 token 19: id 358 logit 27.4347
+30.375 0 HEAD fast: rescored 1 of 98304 rows, widest limit 3.0006, limit violations 0
+30.376 0 N3 rot 0.010 hit 0.279 miss 0.074 act 0.007 router 0.005 head 0.041 attention 0.146 mix+gates 0.027
+30.377 0 cache policy 1: hits 311 misses 73
+30.377 0 step 20: 0.65 s
+30.377 0 token 20: id 153717 logit 25.8804
+31.048 0 HEAD fast: rescored 5 of 98304 rows, widest limit 2.7872, limit violations 0
+31.050 0 N3 rot 0.010 hit 0.265 miss 0.100 act 0.007 router 0.005 head 0.041 attention 0.147 mix+gates 0.028
+31.050 0 cache policy 1: hits 312 misses 72
+31.050 0 step 21: 0.67 s
+31.050 0 token 21: id 11 logit 27.0206
+31.656 0 HEAD fast: rescored 3 of 98304 rows, widest limit 3.1455, limit violations 0
+31.657 0 N3 rot 0.009 hit 0.251 miss 0.108 act 0.007 router 0.005 head 0.041 attention 0.145 mix+gates 0.027
+31.657 0 cache policy 1: hits 296 misses 88
+31.657 0 step 22: 0.61 s
+31.657 0 token 22: id 149935 logit 26.8131
+32.349 0 HEAD fast: rescored 1 of 98304 rows, widest limit 3.0226, limit violations 0
+32.350 0 N3 rot 0.010 hit 0.241 miss 0.129 act 0.007 router 0.005 head 0.041 attention 0.158 mix+gates 0.027
+32.350 0 cache policy 1: hits 275 misses 109
+32.350 0 step 23: 0.69 s
+32.350 0 token 23: id 149910 logit 28.5296
+33.035 0 HEAD fast: rescored 1 of 98304 rows, widest limit 3.2544, limit violations 0
+33.036 0 N3 rot 0.010 hit 0.249 miss 0.120 act 0.007 router 0.005 head 0.041 attention 0.148 mix+gates 0.028
+33.036 0 cache policy 1: hits 260 misses 124
+33.036 0 step 24: 0.69 s
+33.036 0 token 24: id 150060 logit 28.1873
+33.663 0 HEAD fast: rescored 1 of 98304 rows, widest limit 3.5291, limit violations 0
+33.664 0 N3 rot 0.009 hit 0.237 miss 0.141 act 0.007 router 0.005 head 0.042 attention 0.144 mix+gates 0.027
+33.664 0 cache policy 1: hits 271 misses 113
+33.664 0 step 25: 0.63 s
+33.664 0 token 25: id 107566 logit 25.3163
+34.276 0 HEAD fast: rescored 1 of 98304 rows, widest limit 2.8372, limit violations 0
+34.278 0 N3 rot 0.010 hit 0.285 miss 0.056 act 0.007 router 0.005 head 0.041 attention 0.148 mix+gates 0.027
+34.278 0 cache policy 1: hits 260 misses 124
+34.278 0 step 26: 0.61 s
+34.278 0 token 26: id 23068 logit 28.7243
+34.880 0 HEAD fast: rescored 2 of 98304 rows, widest limit 3.2022, limit violations 0
+34.881 0 N3 rot 0.010 hit 0.278 miss 0.077 act 0.007 router 0.005 head 0.042 attention 0.143 mix+gates 0.027
+34.882 0 cache policy 1: hits 316 misses 68
+34.882 0 step 27: 0.60 s
+34.882 0 token 27: id 149876 logit 27.8389
+35.528 0 HEAD fast: rescored 1 of 98304 rows, widest limit 3.3547, limit violations 0
+35.530 0 N3 rot 0.010 hit 0.287 miss 0.064 act 0.007 router 0.005 head 0.041 attention 0.147 mix+gates 0.027
+35.530 0 cache policy 1: hits 309 misses 75
+35.530 0 step 28: 0.65 s
+35.530 0 token 28: id 150924 logit 28.0976
+36.151 0 HEAD fast: rescored 1 of 98304 rows, widest limit 2.8910, limit violations 0
+36.153 0 N3 rot 0.010 hit 0.283 miss 0.055 act 0.007 router 0.005 head 0.041 attention 0.153 mix+gates 0.027
+36.153 0 cache policy 1: hits 322 misses 62
+36.153 0 step 29: 0.62 s
+36.153 0 token 29: id 152721 logit 28.3397
+36.745 0 HEAD fast: rescored 1 of 98304 rows, widest limit 2.7115, limit violations 0
+36.746 0 N3 rot 0.010 hit 0.267 miss 0.077 act 0.007 router 0.005 head 0.041 attention 0.147 mix+gates 0.027
+36.747 0 cache policy 1: hits 314 misses 70
+36.747 0 step 30: 0.59 s
+36.747 0 token 30: id 13 logit 29.5586
+37.412 0 HEAD fast: rescored 1 of 98304 rows, widest limit 3.0579, limit violations 0
+37.413 0 N3 rot 0.010 hit 0.263 miss 0.090 act 0.007 router 0.005 head 0.041 attention 0.154 mix+gates 0.028
+37.413 0 cache policy 1: hits 293 misses 91
+37.413 0 step 31: 0.67 s
+37.413 0 token 31: id 149917 logit 28.1031
+38.057 0 HEAD fast: rescored 1 of 98304 rows, widest limit 3.5523, limit violations 0
+38.058 0 N3 rot 0.010 hit 0.291 miss 0.070 act 0.007 router 0.005 head 0.042 attention 0.159 mix+gates 0.027
+38.059 0 cache policy 1: hits 287 misses 97
+38.059 0 step 32: 0.65 s
+38.059 0 token 32: id 150452 logit 28.2978
+38.644 0 HEAD fast: rescored 1 of 98304 rows, widest limit 3.0598, limit violations 0
+38.645 0 N3 rot 0.010 hit 0.282 miss 0.047 act 0.007 router 0.005 head 0.041 attention 0.144 mix+gates 0.027
+38.646 0 cache policy 1: hits 314 misses 70
+38.646 0 step 33: 0.59 s
+38.646 0 token 33: id 151500 logit 28.5309
+39.304 0 HEAD fast: rescored 1 of 98304 rows, widest limit 2.2400, limit violations 0
+39.305 0 N3 rot 0.010 hit 0.270 miss 0.093 act 0.007 router 0.005 head 0.041 attention 0.158 mix+gates 0.027
+39.306 0 cache policy 1: hits 312 misses 72
+39.306 0 step 34: 0.66 s
+39.306 0 token 34: id 149884 logit 29.3004
+39.915 0 HEAD fast: rescored 1 of 98304 rows, widest limit 3.1016, limit violations 0
+39.916 0 N3 rot 0.010 hit 0.279 miss 0.083 act 0.007 router 0.005 head 0.041 attention 0.144 mix+gates 0.027
+39.916 0 cache policy 1: hits 299 misses 85
+39.916 0 step 35: 0.61 s
+39.916 0 token 35: id 149890 logit 28.7228
+40.553 0 HEAD fast: rescored 1 of 98304 rows, widest limit 3.3675, limit violations 0
+40.554 0 N3 rot 0.010 hit 0.283 miss 0.070 act 0.007 router 0.005 head 0.041 attention 0.152 mix+gates 0.027
+40.554 0 cache policy 1: hits 313 misses 71
+40.554 0 step 36: 0.64 s
+40.554 0 token 36: id 152591 logit 28.5264
+41.217 0 HEAD fast: rescored 3 of 98304 rows, widest limit 3.6865, limit violations 0
+41.219 0 N3 rot 0.010 hit 0.288 miss 0.060 act 0.007 router 0.005 head 0.042 attention 0.149 mix+gates 0.027
+41.219 0 cache policy 1: hits 314 misses 70
+41.219 0 step 37: 0.66 s
+41.219 0 token 37: id 174410 logit 27.8260
+41.830 0 HEAD fast: rescored 1 of 98304 rows, widest limit 3.2288, limit violations 0
+41.831 0 N3 rot 0.010 hit 0.268 miss 0.095 act 0.007 router 0.005 head 0.041 attention 0.145 mix+gates 0.027
+41.831 0 cache policy 1: hits 323 misses 61
+41.831 0 step 38: 0.61 s
+41.831 0 token 38: id 165483 logit 27.4370
+42.471 0 HEAD fast: rescored 1 of 98304 rows, widest limit 2.5725, limit violations 0
+42.473 0 N3 rot 0.010 hit 0.288 miss 0.064 act 0.007 router 0.005 head 0.041 attention 0.154 mix+gates 0.028
+42.473 0 cache policy 1: hits 298 misses 86
+42.473 0 step 39: 0.64 s
+42.473 0 token 39: id 149920 logit 28.6193
+43.059 0 HEAD fast: rescored 3 of 98304 rows, widest limit 3.5445, limit violations 0
+43.060 0 N3 rot 0.010 hit 0.283 miss 0.055 act 0.007 router 0.005 head 0.041 attention 0.144 mix+gates 0.027
+43.060 0 cache policy 1: hits 318 misses 66
+43.060 0 step 40: 0.59 s
+43.060 0 token 40: id 149878 logit 24.9426
+43.684 0 HEAD fast: rescored 1 of 98304 rows, widest limit 3.0501, limit violations 0
+43.685 0 N3 rot 0.010 hit 0.306 miss 0.027 act 0.007 router 0.005 head 0.041 attention 0.165 mix+gates 0.027
+43.685 0 cache policy 1: hits 314 misses 70
+43.685 0 step 41: 0.63 s
+43.685 0 token 41: id 150534 logit 27.1591
+44.338 0 HEAD fast: rescored 1 of 98304 rows, widest limit 2.5678, limit violations 0
+44.339 0 N3 rot 0.009 hit 0.248 miss 0.092 act 0.007 router 0.005 head 0.041 attention 0.148 mix+gates 0.027
+44.339 0 cache policy 1: hits 342 misses 42
+44.339 0 step 42: 0.65 s
+44.339 0 token 42: id 1267 logit 23.4588
+44.911 0 HEAD fast: rescored 1 of 98304 rows, widest limit 2.8543, limit violations 0
+44.913 0 N3 rot 0.010 hit 0.295 miss 0.028 act 0.007 router 0.005 head 0.041 attention 0.144 mix+gates 0.027
+44.913 0 cache policy 1: hits 272 misses 112
+44.913 0 step 43: 0.57 s
+44.913 0 token 43: id 150562 logit 26.3319
+45.535 0 HEAD fast: rescored 1 of 98304 rows, widest limit 2.4140, limit violations 0
+45.537 0 N3 rot 0.010 hit 0.291 miss 0.038 act 0.007 router 0.005 head 0.041 attention 0.158 mix+gates 0.028
+45.537 0 cache policy 1: hits 328 misses 56
+45.537 0 step 44: 0.62 s
+45.537 0 token 44: id 149882 logit 28.8476
+46.119 0 HEAD fast: rescored 1 of 98304 rows, widest limit 2.3565, limit violations 0
+46.120 0 N3 rot 0.010 hit 0.285 miss 0.050 act 0.007 router 0.005 head 0.041 attention 0.144 mix+gates 0.027
+46.120 0 cache policy 1: hits 321 misses 63
+46.120 0 step 45: 0.58 s
+46.120 0 token 45: id 149878 logit 29.1403
+46.736 0 HEAD fast: rescored 1 of 98304 rows, widest limit 2.5876, limit violations 0
+46.738 0 N3 rot 0.010 hit 0.294 miss 0.035 act 0.007 router 0.005 head 0.041 attention 0.155 mix+gates 0.027
+46.738 0 cache policy 1: hits 318 misses 66
+46.738 0 step 46: 0.62 s
+46.738 0 token 46: id 158646 logit 21.3506
+47.382 0 HEAD fast: rescored 1 of 98304 rows, widest limit 1.6887, limit violations 0
+47.383 0 N3 rot 0.010 hit 0.286 miss 0.053 act 0.007 router 0.005 head 0.043 attention 0.151 mix+gates 0.027
+47.384 0 cache policy 1: hits 326 misses 58
+47.384 0 step 47: 0.65 s
+47.384 0 token 47: id 257 logit 27.4582
+47.980 0 HEAD fast: rescored 1 of 98304 rows, widest limit 2.2058, limit violations 0
+47.981 0 N3 rot 0.010 hit 0.282 miss 0.056 act 0.007 router 0.005 head 0.041 attention 0.153 mix+gates 0.027
+47.982 0 cache policy 1: hits 319 misses 65
+47.982 0 step 48: 0.60 s
+47.982 0 token 48: id 150562 logit 27.9224
+48.610 0 HEAD fast: rescored 1 of 98304 rows, widest limit 2.5768, limit violations 0
+48.611 0 N3 rot 0.010 hit 0.284 miss 0.055 act 0.007 router 0.005 head 0.041 attention 0.161 mix+gates 0.027
+48.611 0 cache policy 1: hits 313 misses 71
+48.611 0 step 49: 0.63 s
+48.611 0 token 49: id 11 logit 29.2467
+49.216 0 HEAD fast: rescored 1 of 98304 rows, widest limit 2.7874, limit violations 0
+49.218 0 N3 rot 0.010 hit 0.282 miss 0.071 act 0.007 router 0.005 head 0.041 attention 0.148 mix+gates 0.027
+49.218 0 cache policy 1: hits 313 misses 71
+49.218 0 step 50: 0.61 s
+49.218 0 token 50: id 150022 logit 28.9757
+49.873 0 HEAD fast: rescored 2 of 98304 rows, widest limit 3.3801, limit violations 0
+49.874 0 N3 rot 0.010 hit 0.284 miss 0.068 act 0.007 router 0.005 head 0.041 attention 0.150 mix+gates 0.027
+49.875 0 cache policy 1: hits 317 misses 67
+49.875 0 step 51: 0.66 s
+49.875 0 token 51: id 149876 logit 29.0267
+50.519 0 HEAD fast: rescored 1 of 98304 rows, widest limit 3.0841, limit violations 0
+50.520 0 N3 rot 0.010 hit 0.304 miss 0.042 act 0.008 router 0.005 head 0.041 attention 0.156 mix+gates 0.027
+50.521 0 cache policy 1: hits 319 misses 65
+50.521 0 step 52: 0.65 s
+50.521 0 token 52: id 166786 logit 28.5825
+51.100 0 HEAD fast: rescored 1 of 98304 rows, widest limit 2.1243, limit violations 0
+51.101 0 N3 rot 0.010 hit 0.283 miss 0.048 act 0.007 router 0.005 head 0.041 attention 0.145 mix+gates 0.027
+51.101 0 cache policy 1: hits 344 misses 40
+51.101 0 step 53: 0.58 s
+51.101 0 token 53: id 33912 logit 27.9991
+51.756 0 HEAD fast: rescored 1 of 98304 rows, widest limit 3.2541, limit violations 0
+51.760 0 N3 rot 0.010 hit 0.290 miss 0.044 act 0.007 router 0.005 head 0.048 attention 0.167 mix+gates 0.028
+51.761 0 cache policy 1: hits 316 misses 68
+51.761 0 step 54: 0.66 s
+51.761 0 token 54: id 152774 logit 27.6366
+52.534 0 HEAD fast: rescored 2 of 98304 rows, widest limit 3.5440, limit violations 0
+52.537 0 N3 rot 0.011 hit 0.310 miss 0.061 act 0.008 router 0.005 head 0.042 attention 0.176 mix+gates 0.035
+52.537 0 cache policy 1: hits 319 misses 65
+52.537 0 step 55: 0.77 s
+52.537 0 token 55: id 160947 logit 26.6948
+53.145 0 HEAD fast: rescored 1 of 98304 rows, widest limit 3.2977, limit violations 0
+53.146 0 N3 rot 0.010 hit 0.298 miss 0.041 act 0.007 router 0.005 head 0.041 attention 0.145 mix+gates 0.027
+53.146 0 cache policy 1: hits 323 misses 61
+53.146 0 step 56: 0.61 s
+53.146 0 token 56: id 150173 logit 27.9842
+53.794 0 HEAD fast: rescored 1 of 98304 rows, widest limit 2.7639, limit violations 0
+53.795 0 N3 rot 0.010 hit 0.284 miss 0.056 act 0.007 router 0.005 head 0.041 attention 0.155 mix+gates 0.028
+53.795 0 cache policy 1: hits 336 misses 48
+53.795 0 step 57: 0.65 s
+53.795 0 token 57: id 149882 logit 28.9721
+54.383 0 HEAD fast: rescored 3 of 98304 rows, widest limit 3.3046, limit violations 0
+54.386 0 N3 rot 0.010 hit 0.294 miss 0.044 act 0.007 router 0.005 head 0.041 attention 0.146 mix+gates 0.027
+54.387 0 cache policy 1: hits 314 misses 70
+54.387 0 step 58: 0.59 s
+54.387 0 token 58: id 156815 logit 26.5310
+55.003 0 HEAD fast: rescored 1 of 98304 rows, widest limit 2.5161, limit violations 0
+55.004 0 N3 rot 0.010 hit 0.298 miss 0.038 act 0.007 router 0.005 head 0.041 attention 0.157 mix+gates 0.027
+55.004 0 cache policy 1: hits 331 misses 53
+55.004 0 step 59: 0.62 s
+55.004 0 token 59: id 149890 logit 28.8927
+55.662 0 HEAD fast: rescored 1 of 98304 rows, widest limit 3.0863, limit violations 0
+55.663 0 N3 rot 0.010 hit 0.284 miss 0.057 act 0.007 router 0.005 head 0.043 attention 0.153 mix+gates 0.027
+55.663 0 cache policy 1: hits 332 misses 52
+55.663 0 step 60: 0.66 s
+55.663 0 token 60: id 151649 logit 27.5193
+56.242 0 HEAD fast: rescored 1 of 98304 rows, widest limit 2.9205, limit violations 0
+56.246 0 N3 rot 0.010 hit 0.291 miss 0.039 act 0.007 router 0.005 head 0.041 attention 0.145 mix+gates 0.027
+56.246 0 cache policy 1: hits 315 misses 69
+56.246 0 step 61: 0.58 s
+56.246 0 token 61: id 13 logit 29.3833
+56.894 0 HEAD fast: rescored 2 of 98304 rows, widest limit 3.2815, limit violations 0
+56.895 0 N3 rot 0.010 hit 0.271 miss 0.088 act 0.007 router 0.005 head 0.041 attention 0.151 mix+gates 0.027
+56.895 0 cache policy 1: hits 325 misses 59
+56.895 0 step 62: 0.65 s
+56.895 0 token 62: id 150129 logit 27.7221
+57.535 0 HEAD fast: rescored 1 of 98304 rows, widest limit 3.2310, limit violations 0
+57.536 0 N3 rot 0.010 hit 0.292 miss 0.046 act 0.007 router 0.005 head 0.043 attention 0.153 mix+gates 0.027
+57.536 0 cache policy 1: hits 300 misses 84
+57.536 0 step 63: 0.64 s
+57.536 0 token 63: id 153373 logit 27.3047
+57.773 0 peak resident memory: 10608 MB

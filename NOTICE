@@ -1,0 +1,11 @@
+TrapLab-N2-A733
+Copyright 2026 TrapLab
+
+Powered by Neutrino, Fermion Research.
+
+This is an independent engine for Neutrino-2, a model by Fermion Research, Inc.
+It contains no model weights, tokenizer or other Fermion material. Neutrino-2 is
+derived from Inkling-2-Mini by Thinking Machines Lab (Apache License 2.0).
+"Neutrino" and "Fermion Research" are trademarks of Fermion Research, Inc.
+TrapLab is not affiliated with or endorsed by Fermion Research or Thinking
+Machines Lab.

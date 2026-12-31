@@ -1,0 +1,21 @@
+{
+ "args": {
+  "out": "official444",
+  "duration": 3600.0,
+  "context": 512,
+  "ids": "reference/prompt.ids",
+  "reference": "../cache_test/reference.log",
+  "abort_temp": 80.0,
+  "before": 0.0,
+  "after": 0.0,
+  "cache": 5900,
+  "segments": 1,
+  "check": false
+ },
+ "prompt_tokens": 68,
+ "steps_per_segment": 444,
+ "env": {
+  "OMP_NUM_THREADS": "8"
+ },
+ "engine_sha256": "027b289a92ad0d8d162942b00934197bbf46f0705584e2bc1dc2d448265a9208"
+}

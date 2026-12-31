@@ -1,0 +1,32 @@
+a75148c7719b4eb2dad9fff0ab1d343e35c29625a52ec90f71a8fdbba10843b2  engine/build/n2run
+f6983465cf8409ea58f3f9ca73a501aae7a376804980705c2dd9d7a98f447c06  engine/bacc/n2run
+6c7ab6eec1ffaa325625e6ee229898adef69398d28d3cbac99faf631ae49a38f  benchmark/engine-8core/build/n2run
+db6ad24c041ace7eafbc92b08e09580453446af18a035a0ba7d78cd9c8e1f0b9  benchmark/engine-8core/bacc/n2run
+2cc15e50de28608612890deacaac2acbfa10ee6b8f66c5e644be58c3a36a7983  tested/engine-chat/build/n2run
+295bfab9a7937c2a293a038b253d1f6003b9e3c36b9f9fed5d05d9ea2b4e2d04  tested/engine-8core/build/n2run
+ 0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libgomp.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+chat8 attention.o same
+chat8 attn_weights.o same
+chat8 ckpt.o same
+chat8 crew.o same
+chat8 embed.o same
+chat8 expert.o same
+chat8 forward.o same
+chat8 gpu_dec.o same
+chat8 head.o same
+chat8 main.o same
+chat8 npu.o same
+chat8 ops.o same
+8core attention.o same
+8core attn_weights.o same
+8core ckpt.o same
+8core embed.o same
+8core expert.o same
+8core forward.o same
+8core gpu_dec.o same
+8core head.o same
+8core main.o same
+8core npu.o same
+8core ops.o same

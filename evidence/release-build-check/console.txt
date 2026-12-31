@@ -1,0 +1,22 @@
+engine/ (chat release)
+[    0.0 s] start 
+[    0.0 s] segment_start segment=0
+[   17.3 s] prefill_done segment=0 line=prompt: 68 tokens in 17.19 s
+[   59.0 s] segment_end segment=0 tokens=64 exit=0
+[   59.0 s] end reason=completed
+
+completed: 1.566 tok/s while writing, 64 of 64 checked tokens right, peak 63.6 C
+30 tokens after a 300-token text equal the reference: True
+closed exit 0, peak 75.4 C
+turn 1: waited 4.7 s, 26 tokens at 1.54 tok/s; words and scores equal a fresh start: True
+turn 2: waited 4.4 s, 10 tokens at 1.54 tok/s; words and scores equal a fresh start: True
+PASS
+
+benchmark/engine-8core/
+[    0.0 s] start 
+[    0.0 s] segment_start segment=0
+[   28.0 s] prefill_done segment=0 line=prompt: 68 tokens in 27.88 s
+[   69.2 s] segment_end segment=0 tokens=64 exit=0
+[   69.2 s] end reason=completed
+
+completed: 1.581 tok/s while writing, 64 of 64 checked tokens right, peak 65.0 C

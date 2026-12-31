@@ -1,0 +1,126 @@
+{
+ "end_reason": "completed",
+ "duration_s": 322.9,
+ "tokens": {
+  "generated": 445,
+  "decode_steps": 444,
+  "segments": 1,
+  "prompt_tokens_read": 68
+ },
+ "time_s": {
+  "prefill_total": 29.6,
+  "prefill_each": [
+   29.64
+  ],
+  "decode_total": 291.6,
+  "reset_gaps": [
+   null
+  ]
+ },
+ "tokens_per_second": {
+  "decode_average": 1.5224,
+  "wall_clock_average": 1.3783,
+  "decode_first_60s_of_decoding": 1.4785,
+  "decode_final_300s": 1.5224,
+  "wall_final_300s": 1.4833,
+  "reference_16_steps_other_prompt": 1.225
+ },
+ "same_positions_vs_segment_0": [],
+ "temperature_C": {
+  "cpub": {
+   "start": 44.702,
+   "max": 65.1,
+   "last_10min_mean": 60.15
+  },
+  "ddr": {
+   "start": 43.4,
+   "max": 60.76,
+   "last_10min_mean": 55.91
+  },
+  "npu": {
+   "start": 40.424,
+   "max": 59.582,
+   "last_10min_mean": 54.73
+  },
+  "cpul": {
+   "start": 51.026,
+   "max": 65.726,
+   "last_10min_mean": 62.54
+  },
+  "gpu": {
+   "start": 41.106,
+   "max": 60.884,
+   "last_10min_mean": 55.94
+  }
+ },
+ "cpub_5min_means": [
+  60.02,
+  61.84
+ ],
+ "thermal_equilibrium": "not assessed: run shorter than 20 minutes",
+ "a76": {
+  "seconds_capped_by_heat": 0.0,
+  "cap_transitions": 0,
+  "throttle_episodes": 0,
+  "first_episodes": [],
+  "share_at_2002MHz": 0.9742,
+  "fan_states_seen": [
+   0.0,
+   1.0,
+   2.0,
+   3.0,
+   4.0
+  ],
+  "mean_busy_pct": [
+   96.0,
+   95.3
+  ]
+ },
+ "a55_seconds_capped_by_heat": 0.0,
+ "memory_MB": {
+  "peak_rss": 10637,
+  "peak_anonymous": 6889,
+  "lowest_available": 4462,
+  "growth_per_segment": [
+   {
+    "segment": 0,
+    "anon_MB_per_min": 34.662,
+    "peak_MB": 10637
+   }
+  ],
+  "swap_used_change": 8,
+  "pages_swapped_in": 37,
+  "pages_swapped_out": 2130,
+  "major_faults": 3148
+ },
+ "telemetry": {
+  "rows": 323,
+  "largest_gap_s": 1.01
+ },
+ "a76_frequency_residency_pct": {
+  "416 MHz": 0.29,
+  "780 MHz": 0.02,
+  "1014 MHz": 0.09,
+  "1196 MHz": 0.09,
+  "1404 MHz": 0.13,
+  "1508 MHz": 0.13,
+  "1612 MHz": 0.18,
+  "1716 MHz": 0.24,
+  "1794 MHz": 0.37,
+  "1898 MHz": 0.65,
+  "1950 MHz": 0.62,
+  "2002 MHz": 97.18
+ },
+ "correctness": {
+  "prompt_logits_relL2_vs_original": [
+   3.698e-05
+  ],
+  "limit": 0.0001,
+  "all_values_finite": true,
+  "identical_across_segments": true,
+  "distinct_tokens_in_segment_0": 172,
+  "tokens_checked_vs_original": {
+   "0": "445 of 445"
+  }
+ }
+}

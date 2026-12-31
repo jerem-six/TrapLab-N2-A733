@@ -1,0 +1,52 @@
+open and state: 0.08 s, peak 153 MB
+visit  0 layer  0: load 0.31 attn 0.16 moe 1.52 total 1.99 s, peak 274 MB
+visit  1 layer  1: load 0.27 attn 0.16 moe 1.59 total 2.02 s, peak 388 MB
+visit  2 layer  2: load 0.28 attn 0.16 moe 1.52 total 1.96 s, peak 505 MB
+visit  3 layer  3: load 0.27 attn 0.17 moe 1.57 total 2.01 s, peak 613 MB
+visit  4 layer  4: load 0.28 attn 0.17 moe 1.54 total 2.00 s, peak 730 MB
+visit  5 layer  5: load 0.28 attn 0.17 moe 1.54 total 1.99 s, peak 854 MB
+visit  6 layer  6: load 0.36 attn 0.17 moe 1.30 total 1.83 s, peak 972 MB
+visit  7 layer  7: load 0.36 attn 0.16 moe 1.31 total 1.83 s, peak 1059 MB
+visit  8 layer  8: load 0.35 attn 0.16 moe 1.27 total 1.78 s, peak 1154 MB
+visit  9 layer  9: load 0.36 attn 0.16 moe 1.27 total 1.79 s, peak 1247 MB
+visit 10 layer 10: load 0.36 attn 0.16 moe 1.31 total 1.82 s, peak 1340 MB
+visit 11 layer 11: load 0.36 attn 0.17 moe 1.27 total 1.79 s, peak 1446 MB
+visit 12 layer 12: load 0.35 attn 0.16 moe 1.21 total 1.72 s, peak 1547 MB
+visit 13 layer 13: load 0.35 attn 0.16 moe 1.23 total 1.74 s, peak 1635 MB
+visit 14 layer 14: load 0.35 attn 0.17 moe 1.28 total 1.81 s, peak 1723 MB
+visit 15 layer 15: load 0.35 attn 0.16 moe 1.25 total 1.76 s, peak 1822 MB
+visit 16 layer 16: load 0.35 attn 0.17 moe 1.33 total 1.85 s, peak 1918 MB
+visit 17 layer 17: load 0.35 attn 0.16 moe 1.10 total 1.62 s, peak 2027 MB
+visit 18 layer  6: load 0.35 attn 0.16 moe 1.46 total 2.00 s, peak 2093 MB
+visit 19 layer  7: load 0.35 attn 0.16 moe 1.42 total 1.94 s, peak 2124 MB
+visit 20 layer  8: load 0.35 attn 0.16 moe 1.33 total 1.86 s, peak 2149 MB
+visit 21 layer  9: load 0.36 attn 0.17 moe 1.35 total 1.89 s, peak 2168 MB
+visit 22 layer 10: load 0.37 attn 0.17 moe 1.36 total 1.92 s, peak 2179 MB
+visit 23 layer 11: load 0.36 attn 0.17 moe 1.19 total 1.74 s, peak 2188 MB
+visit 24 layer 12: load 0.35 attn 0.16 moe 1.27 total 1.81 s, peak 2198 MB
+visit 25 layer 13: load 0.35 attn 0.16 moe 1.21 total 1.74 s, peak 2213 MB
+visit 26 layer 14: load 0.35 attn 0.16 moe 1.16 total 1.69 s, peak 2223 MB
+visit 27 layer 15: load 0.35 attn 0.16 moe 1.20 total 1.74 s, peak 2225 MB
+visit 28 layer 16: load 0.35 attn 0.17 moe 1.41 total 1.96 s, peak 2237 MB
+visit 29 layer 17: load 0.35 attn 0.17 moe 1.16 total 1.70 s, peak 2256 MB
+visit 30 layer  6: load 0.35 attn 0.16 moe 1.60 total 2.12 s, peak 2278 MB
+visit 31 layer  7: load 0.35 attn 0.16 moe 1.46 total 2.00 s, peak 2295 MB
+visit 32 layer  8: load 0.35 attn 0.16 moe 1.33 total 1.86 s, peak 2309 MB
+visit 33 layer  9: load 0.34 attn 0.17 moe 1.29 total 1.83 s, peak 2320 MB
+visit 34 layer 10: load 0.35 attn 0.16 moe 1.33 total 1.86 s, peak 2332 MB
+visit 35 layer 11: load 0.35 attn 0.17 moe 1.28 total 1.82 s, peak 2340 MB
+visit 36 layer 12: load 0.35 attn 0.16 moe 1.18 total 1.72 s, peak 2352 MB
+visit 37 layer 13: load 0.35 attn 0.16 moe 1.23 total 1.77 s, peak 2358 MB
+visit 38 layer 14: load 0.35 attn 0.16 moe 1.22 total 1.75 s, peak 2375 MB
+visit 39 layer 15: load 0.35 attn 0.16 moe 1.26 total 1.79 s, peak 2387 MB
+visit 40 layer 16: load 0.35 attn 0.17 moe 1.47 total 2.01 s, peak 2398 MB
+visit 41 layer 17: load 0.35 attn 0.16 moe 1.32 total 1.86 s, peak 2418 MB
+visit 42 layer 18: load 0.28 attn 0.17 moe 1.26 total 1.71 s, peak 2468 MB
+visit 43 layer 19: load 0.28 attn 0.17 moe 1.39 total 1.84 s, peak 2549 MB
+visit 44 layer 20: load 0.27 attn 0.16 moe 1.42 total 1.85 s, peak 2643 MB
+visit 45 layer 21: load 0.27 attn 0.17 moe 1.34 total 1.78 s, peak 2742 MB
+visit 46 layer 22: load 0.27 attn 0.16 moe 1.26 total 1.70 s, peak 2840 MB
+visit 47 layer 23: load 0.28 attn 0.17 moe 1.43 total 1.88 s, peak 2929 MB
+prompt: 35 tokens in 88.87 s
+token 0: id 4896 logit 25.8302
+peak resident memory: 3068 MB

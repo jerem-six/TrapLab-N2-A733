@@ -1,0 +1,1 @@
+16 ordered questions. Common completed items only. Primary exact greedy top1 token. Secondary strict gold > foil raw logit. No tuning. Report per domain and item, ties fail. Blind scoring before unmask.

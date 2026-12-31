@@ -1,0 +1,23 @@
+{
+ "args": {
+  "out": "cooling/20261229_061616_30min",
+  "duration": 1800.0,
+  "context": 512,
+  "ids": "reference/prompt.ids",
+  "reference": "reference/heat-stop.log",
+  "abort_temp": 80.0,
+  "before": 20,
+  "after": 60.0
+ },
+ "prompt_tokens": 68,
+ "steps_per_segment": 444,
+ "env": {
+  "N2_POLICY": "1",
+  "N2_HEAD": "1",
+  "N2_ATTN": "1",
+  "N2_PREFAULT": "0",
+  "OMP_NUM_THREADS": "2",
+  "OMP_PROC_BIND": "true"
+ },
+ "engine_sha256": "5831093b98a32d3663d069ee14004908977da87e284f0a24937df42bcdb1c7c0"
+}

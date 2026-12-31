@@ -1,0 +1,79 @@
+open and state: 0.11 s, peak 153 MB
+visit  0 layer  0: load 0.02 attn 0.44 moe 0.82 total 1.27 s, peak 312 MB
+visit  1 layer  1: load 0.01 attn 0.45 moe 0.76 total 1.23 s, peak 471 MB
+visit  2 layer  2: load 0.02 attn 0.43 moe 0.68 total 1.13 s, peak 618 MB
+visit  3 layer  3: load 0.02 attn 0.43 moe 0.67 total 1.12 s, peak 788 MB
+visit  4 layer  4: load 0.02 attn 0.42 moe 0.68 total 1.12 s, peak 958 MB
+visit  5 layer  5: load 0.02 attn 0.44 moe 0.69 total 1.15 s, peak 1140 MB
+visit  6 layer  6: load 0.03 attn 0.44 moe 0.98 total 1.45 s, peak 1986 MB
+visit  7 layer  7: load 0.03 attn 0.43 moe 0.96 total 1.42 s, peak 2925 MB
+visit  8 layer  8: load 0.03 attn 0.43 moe 0.92 total 1.38 s, peak 3719 MB
+visit  9 layer  9: load 0.03 attn 0.44 moe 0.95 total 1.42 s, peak 4573 MB
+visit 10 layer 10: load 0.03 attn 0.43 moe 0.92 total 1.38 s, peak 5461 MB
+visit 11 layer 11: load 0.03 attn 0.45 moe 0.90 total 1.38 s, peak 6323 MB
+visit 12 layer 12: load 0.03 attn 0.45 moe 0.93 total 1.41 s, peak 7158 MB
+visit 13 layer 13: load 0.03 attn 0.44 moe 0.99 total 1.45 s, peak 8102 MB
+visit 14 layer 14: load 0.03 attn 0.44 moe 0.79 total 1.26 s, peak 8566 MB
+visit 15 layer 15: load 0.03 attn 0.44 moe 0.71 total 1.18 s, peak 8728 MB
+visit 16 layer 16: load 0.03 attn 0.44 moe 0.75 total 1.21 s, peak 8891 MB
+visit 17 layer 17: load 0.03 attn 0.45 moe 0.88 total 1.36 s, peak 9003 MB
+visit 18 layer  6: load 0.00 attn 0.45 moe 0.56 total 1.11 s, peak 9021 MB
+visit 19 layer  7: load 0.00 attn 0.45 moe 0.52 total 1.07 s, peak 9031 MB
+visit 20 layer  8: load 0.00 attn 0.45 moe 0.59 total 1.13 s, peak 9048 MB
+visit 21 layer  9: load 0.00 attn 0.45 moe 0.55 total 1.09 s, peak 9060 MB
+visit 22 layer 10: load 0.00 attn 0.45 moe 0.54 total 1.08 s, peak 9069 MB
+visit 23 layer 11: load 0.00 attn 0.46 moe 0.53 total 1.08 s, peak 9077 MB
+visit 24 layer 12: load 0.00 attn 0.45 moe 0.57 total 1.12 s, peak 9099 MB
+visit 25 layer 13: load 0.00 attn 0.45 moe 0.61 total 1.16 s, peak 9108 MB
+visit 26 layer 14: load 0.00 attn 0.45 moe 0.65 total 1.19 s, peak 9114 MB
+visit 27 layer 15: load 0.00 attn 0.45 moe 0.72 total 1.26 s, peak 9119 MB
+visit 28 layer 16: load 0.00 attn 0.44 moe 0.75 total 1.29 s, peak 9136 MB
+visit 29 layer 17: load 0.00 attn 0.46 moe 0.86 total 1.42 s, peak 9168 MB
+visit 30 layer  6: load 0.00 attn 0.44 moe 0.57 total 1.11 s, peak 9180 MB
+visit 31 layer  7: load 0.00 attn 0.43 moe 0.53 total 1.05 s, peak 9183 MB
+visit 32 layer  8: load 0.00 attn 0.44 moe 0.57 total 1.11 s, peak 9194 MB
+visit 33 layer  9: load 0.00 attn 0.44 moe 0.56 total 1.08 s, peak 9204 MB
+visit 34 layer 10: load 0.00 attn 0.44 moe 0.54 total 1.06 s, peak 9209 MB
+visit 35 layer 11: load 0.00 attn 0.45 moe 0.52 total 1.06 s, peak 9216 MB
+visit 36 layer 12: load 0.00 attn 0.44 moe 0.63 total 1.16 s, peak 9221 MB
+visit 37 layer 13: load 0.00 attn 0.45 moe 0.59 total 1.13 s, peak 9226 MB
+visit 38 layer 14: load 0.00 attn 0.45 moe 0.70 total 1.24 s, peak 9241 MB
+visit 39 layer 15: load 0.00 attn 0.44 moe 0.73 total 1.26 s, peak 9252 MB
+visit 40 layer 16: load 0.00 attn 0.44 moe 0.73 total 1.26 s, peak 9272 MB
+visit 41 layer 17: load 0.00 attn 0.44 moe 0.76 total 1.30 s, peak 9333 MB
+visit 42 layer 18: load 0.01 attn 0.42 moe 0.73 total 1.17 s, peak 9457 MB
+visit 43 layer 19: load 0.02 attn 0.43 moe 0.67 total 1.12 s, peak 9598 MB
+visit 44 layer 20: load 0.01 attn 0.43 moe 0.71 total 1.16 s, peak 9747 MB
+visit 45 layer 21: load 0.01 attn 0.43 moe 0.69 total 1.14 s, peak 9894 MB
+visit 46 layer 22: load 0.01 attn 0.42 moe 0.70 total 1.14 s, peak 10043 MB
+visit 47 layer 23: load 0.02 attn 0.45 moe 0.73 total 1.20 s, peak 10214 MB
+prompt: 136 tokens in 58.29 s
+token 0: id 1735 logit 28.2759
+cache policy 1: hits 1427 misses 3099
+step 1: 0.91 s
+token 1: id 152473 logit 28.5482
+cache policy 1: hits 287 misses 97
+step 2: 0.70 s
+token 2: id 151661 logit 27.9181
+cache policy 1: hits 293 misses 91
+step 3: 0.60 s
+token 3: id 149876 logit 29.6492
+cache policy 1: hits 282 misses 102
+step 4: 0.66 s
+token 4: id 158808 logit 27.6973
+cache policy 1: hits 278 misses 106
+step 5: 0.60 s
+token 5: id 149884 logit 29.0251
+cache policy 1: hits 292 misses 92
+step 6: 0.66 s
+token 6: id 152778 logit 27.7735
+cache policy 1: hits 282 misses 102
+step 7: 0.68 s
+token 7: id 13 logit 29.4971
+cache policy 1: hits 293 misses 91
+step 8: 0.61 s
+token 8: id 200010 logit 29.3315
+cache policy 1: hits 311 misses 73
+step 9: 0.67 s
+token 9: id 200006 logit 20.6067
+peak resident memory: 10679 MB

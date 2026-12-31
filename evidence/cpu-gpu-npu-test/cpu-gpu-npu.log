@@ -1,0 +1,77 @@
+cwd .
+cmd CPUS=6,7 OMP_NUM_THREADS=2 N2_NPU=1 N2_NPU_FILE=npu/head0.nb N2_PREFAULT=0 N2_GPU=1  src/build/n2run models/neutrino-2-server.weights assets --ids 200002 --ngen 3 --logits logits.f32
+5659f11d4565cd7db6158f455be68c3b9e0c1bf78558906f17011ee9fcf9910b  src/build/n2run
+
+open and state: 0.09 s, peak 154 MB
+visit  0 layer  0: load 0.00 attn 0.01 moe 0.58 total 0.59 s, peak 284 MB
+visit  1 layer  1: load 0.00 attn 0.01 moe 0.09 total 0.10 s, peak 369 MB
+visit  2 layer  2: load 0.00 attn 0.00 moe 0.12 total 0.12 s, peak 456 MB
+visit  3 layer  3: load 0.00 attn 0.01 moe 0.09 total 0.10 s, peak 541 MB
+visit  4 layer  4: load 0.00 attn 0.00 moe 0.14 total 0.14 s, peak 625 MB
+visit  5 layer  5: load 0.00 attn 0.01 moe 0.10 total 0.11 s, peak 711 MB
+visit  6 layer  6: load 0.01 attn 0.01 moe 0.11 total 0.12 s, peak 801 MB
+visit  7 layer  7: load 0.00 attn 0.01 moe 0.10 total 0.11 s, peak 889 MB
+visit  8 layer  8: load 0.00 attn 0.01 moe 0.09 total 0.10 s, peak 980 MB
+visit  9 layer  9: load 0.00 attn 0.00 moe 0.11 total 0.12 s, peak 1070 MB
+visit 10 layer 10: load 0.00 attn 0.00 moe 0.08 total 0.08 s, peak 1159 MB
+visit 11 layer 11: load 0.00 attn 0.00 moe 0.08 total 0.09 s, peak 1251 MB
+visit 12 layer 12: load 0.00 attn 0.01 moe 0.10 total 0.11 s, peak 1342 MB
+visit 13 layer 13: load 0.00 attn 0.00 moe 0.08 total 0.09 s, peak 1432 MB
+visit 14 layer 14: load 0.00 attn 0.00 moe 0.09 total 0.10 s, peak 1525 MB
+visit 15 layer 15: load 0.00 attn 0.01 moe 0.08 total 0.09 s, peak 1615 MB
+visit 16 layer 16: load 0.00 attn 0.00 moe 0.07 total 0.08 s, peak 1706 MB
+visit 17 layer 17: load 0.00 attn 0.00 moe 0.10 total 0.11 s, peak 1798 MB
+visit 18 layer  6: load 0.00 attn 0.00 moe 0.05 total 0.05 s, peak 1835 MB
+visit 19 layer  7: load 0.00 attn 0.00 moe 0.03 total 0.04 s, peak 1862 MB
+visit 20 layer  8: load 0.00 attn 0.00 moe 0.03 total 0.03 s, peak 1881 MB
+visit 21 layer  9: load 0.00 attn 0.00 moe 0.03 total 0.04 s, peak 1908 MB
+visit 22 layer 10: load 0.00 attn 0.00 moe 0.02 total 0.02 s, peak 1916 MB
+visit 23 layer 11: load 0.00 attn 0.00 moe 0.03 total 0.04 s, peak 1944 MB
+visit 24 layer 12: load 0.00 attn 0.00 moe 0.02 total 0.02 s, peak 1953 MB
+visit 25 layer 13: load 0.00 attn 0.00 moe 0.04 total 0.05 s, peak 1971 MB
+visit 26 layer 14: load 0.00 attn 0.00 moe 0.05 total 0.05 s, peak 1997 MB
+visit 27 layer 15: load 0.00 attn 0.00 moe 0.05 total 0.06 s, peak 2044 MB
+visit 28 layer 16: load 0.00 attn 0.00 moe 0.04 total 0.05 s, peak 2079 MB
+visit 29 layer 17: load 0.00 attn 0.00 moe 0.04 total 0.05 s, peak 2117 MB
+visit 30 layer  6: load 0.00 attn 0.00 moe 0.01 total 0.01 s, peak 2117 MB
+visit 31 layer  7: load 0.00 attn 0.00 moe 0.03 total 0.04 s, peak 2135 MB
+visit 32 layer  8: load 0.00 attn 0.00 moe 0.04 total 0.04 s, peak 2153 MB
+visit 33 layer  9: load 0.00 attn 0.00 moe 0.03 total 0.03 s, peak 2171 MB
+visit 34 layer 10: load 0.00 attn 0.00 moe 0.01 total 0.01 s, peak 2171 MB
+visit 35 layer 11: load 0.00 attn 0.00 moe 0.03 total 0.03 s, peak 2190 MB
+visit 36 layer 12: load 0.00 attn 0.00 moe 0.02 total 0.02 s, peak 2198 MB
+visit 37 layer 13: load 0.00 attn 0.00 moe 0.03 total 0.03 s, peak 2216 MB
+visit 38 layer 14: load 0.00 attn 0.00 moe 0.04 total 0.04 s, peak 2242 MB
+visit 39 layer 15: load 0.00 attn 0.00 moe 0.03 total 0.03 s, peak 2259 MB
+visit 40 layer 16: load 0.00 attn 0.00 moe 0.04 total 0.05 s, peak 2285 MB
+visit 41 layer 17: load 0.00 attn 0.00 moe 0.07 total 0.08 s, peak 2321 MB
+visit 42 layer 18: load 0.00 attn 0.00 moe 0.08 total 0.08 s, peak 2407 MB
+visit 43 layer 19: load 0.00 attn 0.00 moe 0.08 total 0.08 s, peak 2493 MB
+visit 44 layer 20: load 0.00 attn 0.00 moe 0.11 total 0.11 s, peak 2580 MB
+visit 45 layer 21: load 0.00 attn 0.00 moe 0.08 total 0.08 s, peak 2668 MB
+visit 46 layer 22: load 0.00 attn 0.00 moe 0.08 total 0.08 s, peak 2755 MB
+visit 47 layer 23: load 0.00 attn 0.00 moe 0.11 total 0.12 s, peak 2844 MB
+NPU in step 0.126836 zero 6
+NPU out step 0.304963 zero -82
+NPU head run 1: 9728 rows, 3.44 ms, relL2 0.0104 against CPU, exact winner 12 has NPU rank 1
+N3 rot 0.016 hit 0.126 miss 3.334 act 0.010 router 0.007 head 0.238 attention 0.228 mix+gates 0.029
+VIPLite driver software version 2.0.3.2-AW-2024-08-30
+prompt: 1 tokens in 4.08 s
+token 0: id 12 logit 24.9025
+NPU head run 2: 9728 rows, 3.59 ms, relL2 0.0103 against CPU, exact winner 1642 has NPU rank 1
+N3 rot 0.015 hit 0.219 miss 1.625 act 0.009 router 0.005 head 0.085 attention 0.172 mix+gates 0.029
+cache policy 1: hits 134 misses 250
+step 1: 2.18 s
+token 1: id 1642 logit 22.1307
+NPU head run 3: 9728 rows, 3.51 ms, relL2 0.0100 against CPU, exact winner 11 has NPU rank 1
+N3 rot 0.015 hit 0.223 miss 1.648 act 0.009 router 0.005 head 0.084 attention 0.169 mix+gates 0.029
+cache policy 1: hits 235 misses 149
+step 2: 2.20 s
+token 2: id 11 logit 25.3495
+NPU head run 4: 9728 rows, 3.95 ms, relL2 0.0092 against CPU, exact winner 220 has NPU rank 1
+N3 rot 0.014 hit 0.250 miss 1.244 act 0.009 router 0.005 head 0.087 attention 0.168 mix+gates 0.029
+cache policy 1: hits 238 misses 146
+step 3: 1.82 s
+token 3: id 149880 logit 27.4841
+GPU decode: 1314 jobs, 588672 rows, CPU waited 2.326 s
+peak resident memory: 6879 MB

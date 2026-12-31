@@ -1,0 +1,10 @@
+build/
+bacc/
+model/
+assets/
+runs/
+last_run.log
+__pycache__/
+*.weights
+*.f32
+.venv/

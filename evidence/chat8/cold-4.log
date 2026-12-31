@@ -1,0 +1,232 @@
+open and state: 0.11 s, peak 153 MB
+visit  0 layer  0: load 0.02 attn 0.16 moe 0.43 total 0.60 s, peak 301 MB
+visit  1 layer  1: load 0.02 attn 0.16 moe 0.42 total 0.59 s, peak 458 MB
+visit  2 layer  2: load 0.02 attn 0.16 moe 0.41 total 0.59 s, peak 597 MB
+visit  3 layer  3: load 0.02 attn 0.14 moe 0.42 total 0.58 s, peak 756 MB
+visit  4 layer  4: load 0.02 attn 0.15 moe 0.42 total 0.58 s, peak 920 MB
+visit  5 layer  5: load 0.02 attn 0.16 moe 0.41 total 0.58 s, peak 1089 MB
+visit  6 layer  6: load 0.03 attn 0.16 moe 0.55 total 0.74 s, peak 1782 MB
+visit  7 layer  7: load 0.03 attn 0.16 moe 0.58 total 0.76 s, peak 2552 MB
+visit  8 layer  8: load 0.03 attn 0.16 moe 0.56 total 0.74 s, peak 3278 MB
+visit  9 layer  9: load 0.03 attn 0.15 moe 0.55 total 0.73 s, peak 3979 MB
+visit 10 layer 10: load 0.03 attn 0.16 moe 0.57 total 0.75 s, peak 4734 MB
+visit 11 layer 11: load 0.03 attn 0.16 moe 0.54 total 0.73 s, peak 5432 MB
+visit 12 layer 12: load 0.03 attn 0.16 moe 0.55 total 0.74 s, peak 6095 MB
+visit 13 layer 13: load 0.03 attn 0.15 moe 0.58 total 0.76 s, peak 6831 MB
+visit 14 layer 14: load 0.03 attn 0.15 moe 0.57 total 0.76 s, peak 7575 MB
+visit 15 layer 15: load 0.03 attn 0.15 moe 0.55 total 0.73 s, peak 8265 MB
+visit 16 layer 16: load 0.03 attn 0.16 moe 0.43 total 0.61 s, peak 8598 MB
+visit 17 layer 17: load 0.03 attn 0.16 moe 0.34 total 0.53 s, peak 8698 MB
+visit 18 layer  6: load 0.00 attn 0.16 moe 0.28 total 0.48 s, peak 8720 MB
+visit 19 layer  7: load 0.00 attn 0.17 moe 0.27 total 0.48 s, peak 8738 MB
+visit 20 layer  8: load 0.00 attn 0.16 moe 0.26 total 0.47 s, peak 8753 MB
+visit 21 layer  9: load 0.00 attn 0.16 moe 0.26 total 0.47 s, peak 8764 MB
+visit 22 layer 10: load 0.00 attn 0.16 moe 0.25 total 0.46 s, peak 8773 MB
+visit 23 layer 11: load 0.00 attn 0.16 moe 0.25 total 0.46 s, peak 8785 MB
+visit 24 layer 12: load 0.00 attn 0.16 moe 0.27 total 0.47 s, peak 8805 MB
+visit 25 layer 13: load 0.00 attn 0.16 moe 0.26 total 0.46 s, peak 8816 MB
+visit 26 layer 14: load 0.00 attn 0.16 moe 0.26 total 0.47 s, peak 8826 MB
+visit 27 layer 15: load 0.00 attn 0.16 moe 0.25 total 0.45 s, peak 8834 MB
+visit 28 layer 16: load 0.00 attn 0.16 moe 0.34 total 0.54 s, peak 8844 MB
+visit 29 layer 17: load 0.00 attn 0.17 moe 0.37 total 0.58 s, peak 8872 MB
+visit 30 layer  6: load 0.00 attn 0.17 moe 0.30 total 0.51 s, peak 8885 MB
+visit 31 layer  7: load 0.00 attn 0.16 moe 0.28 total 0.48 s, peak 8892 MB
+visit 32 layer  8: load 0.00 attn 0.17 moe 0.27 total 0.48 s, peak 8898 MB
+visit 33 layer  9: load 0.00 attn 0.16 moe 0.26 total 0.47 s, peak 8907 MB
+visit 34 layer 10: load 0.00 attn 0.17 moe 0.26 total 0.47 s, peak 8913 MB
+visit 35 layer 11: load 0.00 attn 0.17 moe 0.26 total 0.48 s, peak 8923 MB
+visit 36 layer 12: load 0.00 attn 0.17 moe 0.28 total 0.49 s, peak 8931 MB
+visit 37 layer 13: load 0.00 attn 0.17 moe 0.28 total 0.48 s, peak 8945 MB
+visit 38 layer 14: load 0.00 attn 0.16 moe 0.28 total 0.48 s, peak 8962 MB
+visit 39 layer 15: load 0.00 attn 0.16 moe 0.29 total 0.49 s, peak 8983 MB
+visit 40 layer 16: load 0.00 attn 0.16 moe 0.40 total 0.61 s, peak 9011 MB
+visit 41 layer 17: load 0.00 attn 0.17 moe 0.46 total 0.67 s, peak 9071 MB
+visit 42 layer 18: load 0.02 attn 0.14 moe 0.37 total 0.53 s, peak 9189 MB
+visit 43 layer 19: load 0.02 attn 0.14 moe 0.39 total 0.55 s, peak 9321 MB
+visit 44 layer 20: load 0.02 attn 0.14 moe 0.40 total 0.56 s, peak 9461 MB
+visit 45 layer 21: load 0.02 attn 0.14 moe 0.39 total 0.55 s, peak 9602 MB
+visit 46 layer 22: load 0.02 attn 0.14 moe 0.38 total 0.54 s, peak 9741 MB
+visit 47 layer 23: load 0.02 attn 0.15 moe 0.40 total 0.57 s, peak 9890 MB
+prompt: 67 tokens in 27.53 s
+token 0: id 32 logit 28.2323
+cache policy 1: hits 1375 misses 2515
+step 1: 0.95 s
+token 1: id 166786 logit 28.1819
+cache policy 1: hits 283 misses 101
+step 2: 0.65 s
+token 2: id 33912 logit 26.5741
+cache policy 1: hits 291 misses 93
+step 3: 0.68 s
+token 3: id 152221 logit 27.6594
+cache policy 1: hits 281 misses 103
+step 4: 0.61 s
+token 4: id 149910 logit 28.4516
+cache policy 1: hits 264 misses 120
+step 5: 0.69 s
+token 5: id 155503 logit 26.6429
+cache policy 1: hits 262 misses 122
+step 6: 0.67 s
+token 6: id 152591 logit 28.6960
+cache policy 1: hits 264 misses 120
+step 7: 0.63 s
+token 7: id 149920 logit 27.9531
+cache policy 1: hits 293 misses 91
+step 8: 0.67 s
+token 8: id 149878 logit 28.4139
+cache policy 1: hits 298 misses 86
+step 9: 0.60 s
+token 9: id 158646 logit 25.1840
+cache policy 1: hits 306 misses 78
+step 10: 0.65 s
+token 10: id 257 logit 27.3879
+cache policy 1: hits 307 misses 77
+step 11: 0.68 s
+token 11: id 150785 logit 25.7428
+cache policy 1: hits 304 misses 80
+step 12: 0.60 s
+token 12: id 149882 logit 28.4373
+cache policy 1: hits 307 misses 77
+step 13: 0.67 s
+token 13: id 149878 logit 28.9037
+cache policy 1: hits 277 misses 107
+step 14: 0.66 s
+token 14: id 150534 logit 26.6566
+cache policy 1: hits 302 misses 82
+step 15: 0.59 s
+token 15: id 1267 logit 22.7808
+cache policy 1: hits 302 misses 82
+step 16: 0.66 s
+token 16: id 150011 logit 28.5505
+cache policy 1: hits 302 misses 82
+step 17: 0.64 s
+token 17: id 11 logit 28.5892
+cache policy 1: hits 280 misses 104
+step 18: 0.62 s
+token 18: id 152146 logit 27.2198
+cache policy 1: hits 254 misses 130
+step 19: 0.69 s
+token 19: id 150112 logit 27.7569
+cache policy 1: hits 258 misses 126
+step 20: 0.60 s
+token 20: id 149910 logit 27.9933
+cache policy 1: hits 274 misses 110
+step 21: 0.67 s
+token 21: id 153647 logit 26.8289
+cache policy 1: hits 286 misses 98
+step 22: 0.66 s
+token 22: id 169858 logit 27.1685
+cache policy 1: hits 286 misses 98
+step 23: 0.59 s
+token 23: id 150924 logit 27.3800
+cache policy 1: hits 316 misses 68
+step 24: 0.63 s
+token 24: id 13 logit 28.6744
+cache policy 1: hits 318 misses 66
+step 25: 0.62 s
+token 25: id 150078 logit 27.6992
+cache policy 1: hits 264 misses 120
+step 26: 0.62 s
+token 26: id 149884 logit 28.6460
+cache policy 1: hits 280 misses 104
+step 27: 0.65 s
+token 27: id 150564 logit 26.9570
+cache policy 1: hits 307 misses 77
+step 28: 0.60 s
+token 28: id 150301 logit 28.8263
+cache policy 1: hits 295 misses 89
+step 29: 0.64 s
+token 29: id 149876 logit 28.6753
+cache policy 1: hits 306 misses 78
+step 30: 0.63 s
+token 30: id 166786 logit 28.2090
+cache policy 1: hits 317 misses 67
+step 31: 0.59 s
+token 31: id 33912 logit 27.8160
+cache policy 1: hits 313 misses 71
+step 32: 0.62 s
+token 32: id 152774 logit 28.6266
+cache policy 1: hits 313 misses 71
+step 33: 0.59 s
+token 33: id 149878 logit 28.2544
+cache policy 1: hits 312 misses 72
+step 34: 0.63 s
+token 34: id 166786 logit 25.0023
+cache policy 1: hits 316 misses 68
+step 35: 0.62 s
+token 35: id 358 logit 27.0779
+cache policy 1: hits 313 misses 71
+step 36: 0.60 s
+token 36: id 153717 logit 26.7024
+cache policy 1: hits 323 misses 61
+step 37: 0.64 s
+token 37: id 11 logit 27.8859
+cache policy 1: hits 310 misses 74
+step 38: 0.59 s
+token 38: id 152978 logit 27.4527
+cache policy 1: hits 315 misses 69
+step 39: 0.63 s
+token 39: id 150567 logit 27.4693
+cache policy 1: hits 306 misses 78
+step 40: 0.61 s
+token 40: id 149894 logit 29.0137
+cache policy 1: hits 319 misses 65
+step 41: 0.62 s
+token 41: id 149878 logit 27.2486
+cache policy 1: hits 322 misses 62
+step 42: 0.62 s
+token 42: id 162438 logit 24.6061
+cache policy 1: hits 329 misses 55
+step 43: 0.59 s
+token 43: id 12 logit 27.3933
+cache policy 1: hits 318 misses 66
+step 44: 0.65 s
+token 44: id 94320 logit 20.6772
+cache policy 1: hits 294 misses 90
+step 45: 0.60 s
+token 45: id 153717 logit 27.4541
+cache policy 1: hits 316 misses 68
+step 46: 0.63 s
+token 46: id 13 logit 29.1999
+cache policy 1: hits 304 misses 80
+step 47: 0.67 s
+token 47: id 149917 logit 28.0074
+cache policy 1: hits 285 misses 99
+step 48: 0.59 s
+token 48: id 150452 logit 27.9240
+cache policy 1: hits 335 misses 49
+step 49: 0.63 s
+token 49: id 151500 logit 28.6234
+cache policy 1: hits 318 misses 66
+step 50: 0.67 s
+token 50: id 149884 logit 29.3955
+cache policy 1: hits 302 misses 82
+step 51: 0.61 s
+token 51: id 149890 logit 28.9144
+cache policy 1: hits 332 misses 52
+step 52: 0.61 s
+token 52: id 152591 logit 27.6615
+cache policy 1: hits 334 misses 50
+step 53: 0.59 s
+token 53: id 149884 logit 27.5674
+cache policy 1: hits 334 misses 50
+step 54: 0.61 s
+token 54: id 170849 logit 26.8779
+cache policy 1: hits 343 misses 41
+step 55: 0.62 s
+token 55: id 149910 logit 27.8251
+cache policy 1: hits 346 misses 38
+step 56: 0.58 s
+token 56: id 149878 logit 27.4689
+cache policy 1: hits 345 misses 39
+step 57: 0.60 s
+token 57: id 151221 logit 25.5902
+cache policy 1: hits 355 misses 29
+step 58: 0.59 s
+token 58: id 154097 logit 24.9704
+cache policy 1: hits 333 misses 51
+step 59: 0.62 s
+token 59: id 11 logit 28.4638
+cache policy 1: hits 332 misses 52
+step 60: 0.59 s
+token 60: id 151123 logit 27.0521
+peak resident memory: 10575 MB

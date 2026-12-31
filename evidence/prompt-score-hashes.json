@@ -1,0 +1,41 @@
+{
+ "note": "SHA-256 of the 200,058 prompt scores (float32) of each pass. The arrays themselves are model output and are not included.",
+ "runs": {
+  "8core-one-hour": {
+   "prompt_logits_0.f32": "032a8e66609c287054768fae98a1dfde810c3e998338bb155b95428ab7f35adc",
+   "prompt_logits_1.f32": "032a8e66609c287054768fae98a1dfde810c3e998338bb155b95428ab7f35adc",
+   "prompt_logits_10.f32": "032a8e66609c287054768fae98a1dfde810c3e998338bb155b95428ab7f35adc",
+   "prompt_logits_11.f32": "032a8e66609c287054768fae98a1dfde810c3e998338bb155b95428ab7f35adc",
+   "prompt_logits_2.f32": "032a8e66609c287054768fae98a1dfde810c3e998338bb155b95428ab7f35adc",
+   "prompt_logits_3.f32": "032a8e66609c287054768fae98a1dfde810c3e998338bb155b95428ab7f35adc",
+   "prompt_logits_4.f32": "032a8e66609c287054768fae98a1dfde810c3e998338bb155b95428ab7f35adc",
+   "prompt_logits_5.f32": "032a8e66609c287054768fae98a1dfde810c3e998338bb155b95428ab7f35adc",
+   "prompt_logits_6.f32": "032a8e66609c287054768fae98a1dfde810c3e998338bb155b95428ab7f35adc",
+   "prompt_logits_7.f32": "032a8e66609c287054768fae98a1dfde810c3e998338bb155b95428ab7f35adc",
+   "prompt_logits_8.f32": "032a8e66609c287054768fae98a1dfde810c3e998338bb155b95428ab7f35adc",
+   "prompt_logits_9.f32": "032a8e66609c287054768fae98a1dfde810c3e998338bb155b95428ab7f35adc"
+  },
+  "8core-full-pass": {
+   "prompt_logits_0.f32": "032a8e66609c287054768fae98a1dfde810c3e998338bb155b95428ab7f35adc"
+  },
+  "8core-long-answer": {
+   "prompt_logits_0.f32": "032a8e66609c287054768fae98a1dfde810c3e998338bb155b95428ab7f35adc"
+  },
+  "merged-reference-long-answer": {
+   "prompt_logits_0.f32": "032a8e66609c287054768fae98a1dfde810c3e998338bb155b95428ab7f35adc"
+  },
+  "fixed-engine-thirty-minutes": {
+   "prompt_logits_0.f32": "032a8e66609c287054768fae98a1dfde810c3e998338bb155b95428ab7f35adc",
+   "prompt_logits_1.f32": "032a8e66609c287054768fae98a1dfde810c3e998338bb155b95428ab7f35adc",
+   "prompt_logits_2.f32": "032a8e66609c287054768fae98a1dfde810c3e998338bb155b95428ab7f35adc",
+   "prompt_logits_3.f32": "032a8e66609c287054768fae98a1dfde810c3e998338bb155b95428ab7f35adc",
+   "prompt_logits_4.f32": "032a8e66609c287054768fae98a1dfde810c3e998338bb155b95428ab7f35adc"
+  },
+  "fermion-official-cpu-engine": {
+   "prompt_logits_0.f32": "1839f49e1620afd808a82d5f29f3814794a821bc56e751eda361f8b6c04d2159"
+  },
+  "split-engine-full-pass": {
+   "prompt_logits_0.f32": "032a8e66609c287054768fae98a1dfde810c3e998338bb155b95428ab7f35adc"
+  }
+ }
+}

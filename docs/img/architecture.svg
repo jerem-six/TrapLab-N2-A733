@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="How one token is computed">
+<rect width="900" height="560" rx="10" fill="#ffffff"/>
+<text x="28.0" y="38.0" font-size="20" fill="#1d1f23" text-anchor="start" font-weight="600">How one token is computed</text>
+<text x="28.0" y="60.0" font-size="13.5" fill="#5d6470" text-anchor="start" font-weight="400">All eight selected experts are always computed. The checkpoint stays compressed; only the busiest experts are unpacked in RAM.</text>
+<rect x="28" y="84" width="170" height="84" rx="8" fill="#f5f6f8" stroke="#5d6470" stroke-width="1.5"/>
+<text x="42.0" y="108.0" font-size="14.5" fill="#1d1f23" text-anchor="start" font-weight="600">Token in</text>
+<text x="42.0" y="128.0" font-size="12.5" fill="#5d6470" text-anchor="start" font-weight="400">embedding row,</text>
+<text x="42.0" y="145.0" font-size="12.5" fill="#5d6470" text-anchor="start" font-weight="400">decoded on use</text>
+<line x1="198.0" y1="126.0" x2="232.0" y2="126.0" stroke="#5d6470" stroke-width="1.8"/>
+<path d="M225,121L232,126L225,131z" fill="#5d6470"/>
+<rect x="234" y="84" width="432" height="84" rx="8" fill="#f5f6f8" stroke="#5d6470" stroke-width="1.5"/>
+<text x="248.0" y="108.0" font-size="14.5" fill="#1d1f23" text-anchor="start" font-weight="600">48 layer visits</text>
+<text x="248.0" y="128.0" font-size="12.5" fill="#5d6470" text-anchor="start" font-weight="400">layers 0–5 once, layers 6–17 three times, layers 18–23 once</text>
+<text x="248.0" y="145.0" font-size="12.5" fill="#5d6470" text-anchor="start" font-weight="400">each visit: attention, then 8 of 128 experts</text>
+<line x1="666.0" y1="126.0" x2="700.0" y2="126.0" stroke="#5d6470" stroke-width="1.8"/>
+<path d="M693,121L700,126L693,131z" fill="#5d6470"/>
+<rect x="702" y="84" width="170" height="84" rx="8" fill="#f5f6f8" stroke="#5d6470" stroke-width="1.5"/>
+<text x="716.0" y="108.0" font-size="14.5" fill="#1d1f23" text-anchor="start" font-weight="600">Next token</text>
+<text x="716.0" y="128.0" font-size="12.5" fill="#5d6470" text-anchor="start" font-weight="400">200,058 scores;</text>
+<text x="716.0" y="145.0" font-size="12.5" fill="#5d6470" text-anchor="start" font-weight="400">top word is exact</text>
+<line x1="450.0" y1="168.0" x2="450.0" y2="200.0" stroke="#5d6470" stroke-width="1.8"/>
+<path d="M445,193L450,200L455,193z" fill="#5d6470"/>
+<text x="28.0" y="216.0" font-size="14.5" fill="#1d1f23" text-anchor="start" font-weight="600">Inside one visit, while writing</text>
+<rect x="28" y="232" width="416" height="178" rx="8" fill="#e9f2fd" stroke="#257de0" stroke-width="1.5"/>
+<text x="42.0" y="256.0" font-size="14.5" fill="#1d1f23" text-anchor="start" font-weight="600">Two fast cores (Cortex-A76)</text>
+<text x="42.0" y="276.0" font-size="12.5" fill="#5d6470" text-anchor="start" font-weight="400">attention: 4- and 5-bit weights used while still packed</text>
+<text x="42.0" y="293.0" font-size="12.5" fill="#5d6470" text-anchor="start" font-weight="400">experts found in the cache: 16 weights per instruction</text>
+<text x="42.0" y="310.0" font-size="12.5" fill="#5d6470" text-anchor="start" font-weight="400">uncached experts beyond the two handed over</text>
+<text x="42.0" y="327.0" font-size="12.5" fill="#5d6470" text-anchor="start" font-weight="400">router, mixing, output layer</text>
+<text x="42.0" y="344.0" font-size="12.5" fill="#5d6470" text-anchor="start" font-weight="400">adds all eight results in a fixed order, so the</text>
+<text x="42.0" y="361.0" font-size="12.5" fill="#5d6470" text-anchor="start" font-weight="400">answer does not depend on which core was faster</text>
+<rect x="456" y="232" width="416" height="178" rx="8" fill="#fdeee6" stroke="#f47230" stroke-width="1.5"/>
+<text x="470.0" y="256.0" font-size="14.5" fill="#1d1f23" text-anchor="start" font-weight="600">Six slow cores (Cortex-A55)</text>
+<text x="470.0" y="276.0" font-size="12.5" fill="#5d6470" text-anchor="start" font-weight="400">up to two uncached experts per visit:</text>
+<text x="470.0" y="293.0" font-size="12.5" fill="#5d6470" text-anchor="start" font-weight="400">decoded from trellis code and multiplied in place</text>
+<text x="470.0" y="310.0" font-size="12.5" fill="#5d6470" text-anchor="start" font-weight="400">the attention gate matrix</text>
+<text x="470.0" y="327.0" font-size="12.5" fill="#5d6470" text-anchor="start" font-weight="400"></text>
+<text x="470.0" y="344.0" font-size="12.5" fill="#5d6470" text-anchor="start" font-weight="400">while reading a message: a share of the expert and</text>
+<text x="470.0" y="361.0" font-size="12.5" fill="#5d6470" text-anchor="start" font-weight="400">attention rows, handed out in small pieces</text>
+<line x1="236.0" y1="446.0" x2="236.0" y2="412.0" stroke="#5d6470" stroke-width="1.8"/>
+<path d="M231,419L236,412L241,419z" fill="#5d6470"/>
+<line x1="664.0" y1="446.0" x2="664.0" y2="412.0" stroke="#5d6470" stroke-width="1.8"/>
+<path d="M659,419L664,412L669,419z" fill="#5d6470"/>
+<rect x="28" y="448" width="416" height="84" rx="8" fill="#f5f6f8" stroke="#5d6470" stroke-width="1.5"/>
+<text x="42.0" y="472.0" font-size="14.5" fill="#1d1f23" text-anchor="start" font-weight="600">Expert cache, 5.9 GB of RAM</text>
+<text x="42.0" y="492.0" font-size="12.5" fill="#5d6470" text-anchor="start" font-weight="400">about 740 of 3,072 experts, unpacked to 8 bits</text>
+<text x="42.0" y="509.0" font-size="12.5" fill="#5d6470" text-anchor="start" font-weight="400">kept by how often and how recently they were used</text>
+<rect x="456" y="448" width="416" height="84" rx="8" fill="#f5f6f8" stroke="#5d6470" stroke-width="1.5"/>
+<text x="470.0" y="472.0" font-size="14.5" fill="#1d1f23" text-anchor="start" font-weight="600">Checkpoint, 4.8 GB, memory-mapped</text>
+<text x="470.0" y="492.0" font-size="12.5" fill="#5d6470" text-anchor="start" font-weight="400">read-only; experts at 4 to 8 bits per 4 weights</text>
+<text x="470.0" y="509.0" font-size="12.5" fill="#5d6470" text-anchor="start" font-weight="400">never expanded as a whole</text>
+</svg>

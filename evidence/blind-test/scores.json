@@ -1,0 +1,542 @@
+[
+ {
+  "n": 1,
+  "domain": "logic",
+  "prompt": "2,4,8,16,",
+  "answer": "32",
+  "foil": "24",
+  "A": {
+   "top": 68341,
+   "exact": 1,
+   "preference": 1,
+   "margin": 5.69322,
+   "gold_p": 0.701352,
+   "rank": 1
+  },
+  "B": {
+   "top": 68341,
+   "exact": 1,
+   "preference": 1,
+   "margin": 5.76256,
+   "gold_p": 0.719527,
+   "rank": 1
+  },
+  "C": {
+   "top": 68341,
+   "exact": 1,
+   "preference": 1,
+   "margin": 5.79526,
+   "gold_p": 0.711228,
+   "rank": 1
+  },
+  "tv": {
+   "AB": 0.025739,
+   "AC": 0.018775,
+   "BC": 0.011827
+  }
+ },
+ {
+  "n": 2,
+  "domain": "math",
+  "prompt": "6*7=",
+  "answer": "42",
+  "foil": "36",
+  "A": {
+   "top": 68872,
+   "exact": 1,
+   "preference": 1,
+   "margin": 5.61808,
+   "gold_p": 0.354077,
+   "rank": 1
+  },
+  "B": {
+   "top": 68872,
+   "exact": 1,
+   "preference": 1,
+   "margin": 5.68668,
+   "gold_p": 0.356733,
+   "rank": 1
+  },
+  "C": {
+   "top": 68872,
+   "exact": 1,
+   "preference": 1,
+   "margin": 5.77816,
+   "gold_p": 0.35562,
+   "rank": 1
+  },
+  "tv": {
+   "AB": 0.014981,
+   "AC": 0.020211,
+   "BC": 0.01599
+  }
+ },
+ {
+  "n": 3,
+  "domain": "coding",
+  "prompt": ">>> int(True)\n",
+  "answer": "1",
+  "foil": "0",
+  "A": {
+   "top": 16,
+   "exact": 1,
+   "preference": 1,
+   "margin": 8.66303,
+   "gold_p": 0.822382,
+   "rank": 1
+  },
+  "B": {
+   "top": 16,
+   "exact": 1,
+   "preference": 1,
+   "margin": 9.16431,
+   "gold_p": 0.779902,
+   "rank": 1
+  },
+  "C": {
+   "top": 16,
+   "exact": 1,
+   "preference": 1,
+   "margin": 8.92027,
+   "gold_p": 0.782741,
+   "rank": 1
+  },
+  "tv": {
+   "AB": 0.043586,
+   "AC": 0.041004,
+   "BC": 0.00799
+  }
+ },
+ {
+  "n": 4,
+  "domain": "instruction",
+  "prompt": "Say only Q:",
+  "answer": " Q",
+  "foil": " R",
+  "A": {
+   "top": 220,
+   "exact": 0,
+   "preference": 1,
+   "margin": 1.97908,
+   "gold_p": 0.004495,
+   "rank": 29
+  },
+  "B": {
+   "top": 220,
+   "exact": 0,
+   "preference": 1,
+   "margin": 1.81114,
+   "gold_p": 0.003345,
+   "rank": 38
+  },
+  "C": {
+   "top": 220,
+   "exact": 0,
+   "preference": 1,
+   "margin": 1.87668,
+   "gold_p": 0.00356,
+   "rank": 35
+  },
+  "tv": {
+   "AB": 0.045758,
+   "AC": 0.040583,
+   "BC": 0.019273
+  }
+ },
+ {
+  "n": 5,
+  "domain": "logic",
+  "prompt": "Monday + 2 days =",
+  "answer": " Wednesday",
+  "foil": " Tuesday",
+  "A": {
+   "top": 220,
+   "exact": 0,
+   "preference": 1,
+   "margin": 0.49429,
+   "gold_p": 0.120227,
+   "rank": 3
+  },
+  "B": {
+   "top": 220,
+   "exact": 0,
+   "preference": 1,
+   "margin": 0.42756,
+   "gold_p": 0.11201,
+   "rank": 3
+  },
+  "C": {
+   "top": 220,
+   "exact": 0,
+   "preference": 1,
+   "margin": 0.46748,
+   "gold_p": 0.136262,
+   "rank": 2
+  },
+  "tv": {
+   "AB": 0.04094,
+   "AC": 0.043684,
+   "BC": 0.051423
+  }
+ },
+ {
+  "n": 6,
+  "domain": "math",
+  "prompt": "81/9=",
+  "answer": "9",
+  "foil": "8",
+  "A": {
+   "top": 24,
+   "exact": 1,
+   "preference": 1,
+   "margin": 3.26488,
+   "gold_p": 0.423501,
+   "rank": 1
+  },
+  "B": {
+   "top": 24,
+   "exact": 1,
+   "preference": 1,
+   "margin": 3.30396,
+   "gold_p": 0.458926,
+   "rank": 1
+  },
+  "C": {
+   "top": 24,
+   "exact": 1,
+   "preference": 1,
+   "margin": 3.25006,
+   "gold_p": 0.432754,
+   "rank": 1
+  },
+  "tv": {
+   "AB": 0.050663,
+   "AC": 0.023014,
+   "BC": 0.039241
+  }
+ },
+ {
+  "n": 7,
+  "domain": "coding",
+  "prompt": ">>> len(\"cat\")\n",
+  "answer": "3",
+  "foil": "2",
+  "A": {
+   "top": 18,
+   "exact": 1,
+   "preference": 1,
+   "margin": 10.16279,
+   "gold_p": 0.368662,
+   "rank": 1
+  },
+  "B": {
+   "top": 18,
+   "exact": 1,
+   "preference": 1,
+   "margin": 10.37259,
+   "gold_p": 0.418636,
+   "rank": 1
+  },
+  "C": {
+   "top": 18,
+   "exact": 1,
+   "preference": 1,
+   "margin": 10.3886,
+   "gold_p": 0.436814,
+   "rank": 1
+  },
+  "tv": {
+   "AB": 0.091989,
+   "AC": 0.102262,
+   "BC": 0.022339
+  }
+ },
+ {
+  "n": 8,
+  "domain": "instruction",
+  "prompt": "Uppercase x:",
+  "answer": " X",
+  "foil": " x",
+  "A": {
+   "top": 220,
+   "exact": 0,
+   "preference": 0,
+   "margin": -0.45884,
+   "gold_p": 0.005109,
+   "rank": 16
+  },
+  "B": {
+   "top": 220,
+   "exact": 0,
+   "preference": 0,
+   "margin": -0.5271,
+   "gold_p": 0.00522,
+   "rank": 16
+  },
+  "C": {
+   "top": 220,
+   "exact": 0,
+   "preference": 0,
+   "margin": -0.58162,
+   "gold_p": 0.004513,
+   "rank": 16
+  },
+  "tv": {
+   "AB": 0.040964,
+   "AC": 0.059206,
+   "BC": 0.042131
+  }
+ },
+ {
+  "n": 9,
+  "domain": "logic",
+  "prompt": "A<B<C. Largest:",
+  "answer": " C",
+  "foil": " A",
+  "A": {
+   "top": 149897,
+   "exact": 0,
+   "preference": 0,
+   "margin": -1.41632,
+   "gold_p": 0.056291,
+   "rank": 3
+  },
+  "B": {
+   "top": 149897,
+   "exact": 0,
+   "preference": 0,
+   "margin": -1.83485,
+   "gold_p": 0.029616,
+   "rank": 7
+  },
+  "C": {
+   "top": 149897,
+   "exact": 0,
+   "preference": 0,
+   "margin": -1.86407,
+   "gold_p": 0.029395,
+   "rank": 7
+  },
+  "tv": {
+   "AB": 0.14907,
+   "AC": 0.161499,
+   "BC": 0.059496
+  }
+ },
+ {
+  "n": 10,
+  "domain": "math",
+  "prompt": "3+4*2=",
+  "answer": "11",
+  "foil": "14",
+  "A": {
+   "top": 68052,
+   "exact": 1,
+   "preference": 1,
+   "margin": 0.54537,
+   "gold_p": 0.136026,
+   "rank": 1
+  },
+  "B": {
+   "top": 68052,
+   "exact": 1,
+   "preference": 1,
+   "margin": 0.36318,
+   "gold_p": 0.130578,
+   "rank": 1
+  },
+  "C": {
+   "top": 68052,
+   "exact": 1,
+   "preference": 1,
+   "margin": 0.29807,
+   "gold_p": 0.126813,
+   "rank": 1
+  },
+  "tv": {
+   "AB": 0.042294,
+   "AC": 0.04038,
+   "BC": 0.017814
+  }
+ },
+ {
+  "n": 11,
+  "domain": "coding",
+  "prompt": ">>> 5//2\n",
+  "answer": "2",
+  "foil": "3",
+  "A": {
+   "top": 17,
+   "exact": 1,
+   "preference": 1,
+   "margin": 4.63424,
+   "gold_p": 0.540904,
+   "rank": 1
+  },
+  "B": {
+   "top": 17,
+   "exact": 1,
+   "preference": 1,
+   "margin": 4.31466,
+   "gold_p": 0.453515,
+   "rank": 1
+  },
+  "C": {
+   "top": 17,
+   "exact": 1,
+   "preference": 1,
+   "margin": 4.29507,
+   "gold_p": 0.51696,
+   "rank": 1
+  },
+  "tv": {
+   "AB": 0.104941,
+   "AC": 0.061067,
+   "BC": 0.086602
+  }
+ },
+ {
+  "n": 12,
+  "domain": "instruction",
+  "prompt": "Lowercase B:",
+  "answer": " b",
+  "foil": " B",
+  "A": {
+   "top": 220,
+   "exact": 0,
+   "preference": 0,
+   "margin": -1.45028,
+   "gold_p": 0.002826,
+   "rank": 29
+  },
+  "B": {
+   "top": 220,
+   "exact": 0,
+   "preference": 0,
+   "margin": -1.36983,
+   "gold_p": 0.003074,
+   "rank": 27
+  },
+  "C": {
+   "top": 220,
+   "exact": 0,
+   "preference": 0,
+   "margin": -1.33661,
+   "gold_p": 0.003145,
+   "rank": 27
+  },
+  "tv": {
+   "AB": 0.034873,
+   "AC": 0.037506,
+   "BC": 0.02381
+  }
+ },
+ {
+  "n": 13,
+  "domain": "logic",
+  "prompt": "1,1,2,3,5,",
+  "answer": "8",
+  "foil": "7",
+  "A": {
+   "top": 21,
+   "exact": 0,
+   "preference": 1,
+   "margin": 0.13686,
+   "gold_p": 0.214397,
+   "rank": 2
+  },
+  "B": {
+   "top": 21,
+   "exact": 0,
+   "preference": 0,
+   "margin": -0.11498,
+   "gold_p": 0.192619,
+   "rank": 3
+  },
+  "C": {
+   "top": 21,
+   "exact": 0,
+   "preference": 0,
+   "margin": -0.03337,
+   "gold_p": 0.203209,
+   "rank": 3
+  },
+  "tv": {
+   "AB": 0.046164,
+   "AC": 0.035598,
+   "BC": 0.022315
+  }
+ },
+ {
+  "n": 14,
+  "domain": "math",
+  "prompt": "25% of 80 = ",
+  "answer": "20",
+  "foil": "25",
+  "A": {
+   "top": 68020,
+   "exact": 1,
+   "preference": 1,
+   "margin": 3.09627,
+   "gold_p": 0.730376,
+   "rank": 1
+  },
+  "B": {
+   "top": 68020,
+   "exact": 1,
+   "preference": 1,
+   "margin": 3.2125,
+   "gold_p": 0.736872,
+   "rank": 1
+  },
+  "C": {
+   "top": 68020,
+   "exact": 1,
+   "preference": 1,
+   "margin": 3.19993,
+   "gold_p": 0.732916,
+   "rank": 1
+  },
+  "tv": {
+   "AB": 0.011899,
+   "AC": 0.007429,
+   "BC": 0.006558
+  }
+ },
+ {
+  "n": 15,
+  "domain": "coding",
+  "prompt": ">>> bool(0)\n",
+  "answer": "False",
+  "foil": "True",
+  "A": {
+   "top": 3020,
+   "exact": 1,
+   "preference": 1,
+   "margin": 4.52409,
+   "gold_p": 0.805095,
+   "rank": 1
+  },
+  "B": {
+   "top": 3020,
+   "exact": 1,
+   "preference": 1,
+   "margin": 4.50894,
+   "gold_p": 0.767531,
+   "rank": 1
+  },
+  "C": {
+   "top": 3020,
+   "exact": 1,
+   "preference": 1,
+   "margin": 4.46513,
+   "gold_p": 0.759656,
+   "rank": 1
+  },
+  "tv": {
+   "AB": 0.048863,
+   "AC": 0.05378,
+   "BC": 0.010246
+  }
+ }
+]

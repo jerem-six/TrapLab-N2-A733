@@ -1,0 +1,17 @@
+{
+ "engine_sha256": "a75148c7719b4eb2dad9fff0ab1d343e35c29625a52ec90f71a8fdbba10843b2",
+ "prompt_tokens": 68,
+ "tokens_per_pass": 64,
+ "passes": 1,
+ "duration": 600,
+ "stop_temp": 80,
+ "env": {
+  "N2_POLICY": "1",
+  "N2_CACHE_MB": "5900",
+  "N2_HEAD": "1",
+  "N2_ATTN": "2",
+  "N2_PREFAULT": "0",
+  "OMP_NUM_THREADS": "2",
+  "OMP_PROC_BIND": "true"
+ }
+}

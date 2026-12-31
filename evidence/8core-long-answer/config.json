@@ -1,0 +1,27 @@
+{
+ "args": {
+  "out": "cooling/20261231_002913_long2048",
+  "duration": 2700.0,
+  "context": 2048,
+  "ids": "reference/prompt.ids",
+  "reference": "cache_test/reference.log",
+  "abort_temp": 80.0,
+  "before": 5.0,
+  "after": 30.0,
+  "cache": 5900,
+  "segments": 1,
+  "check": false
+ },
+ "prompt_tokens": 68,
+ "steps_per_segment": 1980,
+ "env": {
+  "N2_POLICY": "1",
+  "N2_CACHE_MB": "5900",
+  "N2_HEAD": "1",
+  "N2_ATTN": "2",
+  "N2_PREFAULT": "0",
+  "OMP_NUM_THREADS": "2",
+  "OMP_PROC_BIND": "true"
+ },
+ "engine_sha256": "295bfab9a7937c2a293a038b253d1f6003b9e3c36b9f9fed5d05d9ea2b4e2d04"
+}

@@ -1,0 +1,2 @@
+relL2=8.109e-05 maxabs=2.643e-03 nonfinite=0 top5_same=True
+tokens compared 17, same: True

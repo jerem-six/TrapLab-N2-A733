@@ -1,0 +1,134 @@
+{
+ "end_reason": "completed",
+ "duration_s": 1366.7,
+ "tokens": {
+  "generated": 1981,
+  "decode_steps": 1980,
+  "segments": 1,
+  "prompt_tokens_read": 68
+ },
+ "time_s": {
+  "prefill_total": 28.1,
+  "prefill_each": [
+   28.15
+  ],
+  "decode_total": 1337.1,
+  "reset_gaps": [
+   null
+  ]
+ },
+ "tokens_per_second": {
+  "decode_average": 1.4808,
+  "wall_clock_average": 1.4495,
+  "decode_first_60s_of_decoding": 1.5573,
+  "decode_final_300s": 1.4388,
+  "wall_final_300s": 1.4333,
+  "reference_16_steps_other_prompt": 1.225
+ },
+ "same_positions_vs_segment_0": [],
+ "temperature_C": {
+  "cpub": {
+   "start": 29.698,
+   "max": 65.254,
+   "last_10min_mean": 63.73
+  },
+  "ddr": {
+   "start": 30.938,
+   "max": 63.488,
+   "last_10min_mean": 59.44
+  },
+  "npu": {
+   "start": 30.814,
+   "max": 62.248,
+   "last_10min_mean": 58.09
+  },
+  "cpul": {
+   "start": 29.574,
+   "max": 69.089,
+   "last_10min_mean": 64.55
+  },
+  "gpu": {
+   "start": 29.76,
+   "max": 63.488,
+   "last_10min_mean": 59.72
+  }
+ },
+ "cpub_5min_means": [
+  60.38,
+  63.15,
+  63.63,
+  63.69,
+  63.84
+ ],
+ "thermal_equilibrium": {
+  "last_10min_slope_C_per_min": 0.022,
+  "last_two_5min_means_differ_C": 0.2,
+  "criterion": "slope within 0.1 C/min and means within 1 C",
+  "supported": true
+ },
+ "a76": {
+  "seconds_capped_by_heat": 0.0,
+  "cap_transitions": 0,
+  "throttle_episodes": 0,
+  "first_episodes": [],
+  "share_at_2002MHz": 0.9422,
+  "fan_states_seen": [
+   0.0,
+   1.0,
+   2.0,
+   3.0,
+   4.0
+  ],
+  "mean_busy_pct": [
+   93.6,
+   93.1
+  ]
+ },
+ "a55_seconds_capped_by_heat": 0.0,
+ "memory_MB": {
+  "peak_rss": 11150,
+  "peak_anonymous": 7466,
+  "lowest_available": 3862,
+  "growth_per_segment": [
+   {
+    "segment": 0,
+    "anon_MB_per_min": 32.996,
+    "peak_MB": 11150
+   }
+  ],
+  "swap_used_change": 60,
+  "pages_swapped_in": 61,
+  "pages_swapped_out": 15740,
+  "major_faults": 4620
+ },
+ "telemetry": {
+  "rows": 1402,
+  "largest_gap_s": 1.02
+ },
+ "a76_frequency_residency_pct": {
+  "416 MHz": 0.08,
+  "780 MHz": 0.0,
+  "1014 MHz": 0.01,
+  "1196 MHz": 0.04,
+  "1404 MHz": 0.17,
+  "1508 MHz": 0.21,
+  "1612 MHz": 0.43,
+  "1716 MHz": 0.78,
+  "1794 MHz": 0.95,
+  "1898 MHz": 1.77,
+  "1950 MHz": 1.37,
+  "2002 MHz": 94.17
+ },
+ "correctness": {
+  "prompt_logits_relL2_vs_original": [
+   3.698e-05
+  ],
+  "limit": 0.0001,
+  "all_values_finite": true,
+  "identical_across_segments": true,
+  "distinct_tokens_in_segment_0": 326,
+  "tokens_checked_vs_original": {
+   "0": "445 of 445"
+  }
+ }
+}

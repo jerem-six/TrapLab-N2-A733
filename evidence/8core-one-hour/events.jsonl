@@ -1,0 +1,39 @@
+{"event": "start", "mono": 6929.080837498, "elapsed": 0.006, "state": {"mono": 6929.07658654, "wall": 1798673216.2509344, "freq": "416000 637327\n780000 18337\n1014000 8901\n1196000 4550\n1404000 6817\n1508000 3345\n1612000 2246\n1716000 1295\n1794000 420\n1898000 4062\n1950000 1034\n2002000 4462\n", "cap": "state0\t6928033\nstate1\t0\nstate2\t0\nstate3\t0\nstate4\t0\nstate5\t0\nstate6\t0\nstate7\t0\nstate8\t0\nstate9\t0\nstate10\t0\nstate11\t0\n", "cap_trans": "0\n", "temps": {"npu_thermal_zone": 35.96, "cpub_thermal_zone": 34.906, "cpul_thermal_zone": 34.658, "ddr_thermal_zone": 36.766, "gpu_thermal_zone": 34.906}, "mem": {"MemTotal": 12164404, "MemFree": 6209072, "MemAvailable": 11552448, "Buffers": 46748, "Cached": 5577860, "SwapCached": 0, "Active": 344808, "Inactive": 5416348, "Active(anon)": 7440, "Inactive(anon)": 335596, "Active(file)": 337368, "Inactive(file)": 5080752, "Unevictable": 0, "Mlocked": 0, "SwapTotal": 6082200, "SwapFree": 6082200, "Dirty": 44, "Writeback": 0, "AnonPages": 136588, "Mapped": 111072, "Shmem": 206488, "KReclaimable": 51108, "Slab": 101368, "SReclaimable": 51108, "SUnreclaim": 50260, "KernelStack": 4320, "PageTables": 3828, "SecPageTables": 0, "NFS_Unstable": 0, "Bounce": 0, "WritebackTmp": 0, "CommitLimit": 12164400, "Committed_AS": 1117588, "VmallocTotal": 257687552, "VmallocUsed": 47800, "VmallocChunk": 0, "Percpu": 3008, "CmaTotal": 16384, "CmaFree": 9344, "HugePages_Total": 0, "HugePages_Free": 0, "HugePages_Rsvd": 0, "HugePages_Surp": 0, "Hugepagesize": 2048, "Hugetlb": 0}}}
+{"event": "segment_start", "mono": 6929.094861498, "elapsed": 0.02, "segment": 0, "idle_gap": null}
+{"event": "prefill_done", "mono": 6958.959594265, "elapsed": 29.884, "segment": 0, "line": "prompt: 68 tokens in 29.66 s"}
+{"event": "segment_end", "mono": 7250.184121156, "elapsed": 321.109, "segment": 0, "tokens": 445, "exit": 0}
+{"event": "segment_start", "mono": 7250.194520489, "elapsed": 321.119, "segment": 1, "idle_gap": 0.011}
+{"event": "prefill_done", "mono": 7278.419799111, "elapsed": 349.344, "segment": 1, "line": "prompt: 68 tokens in 28.10 s"}
+{"event": "segment_end", "mono": 7562.980560925, "elapsed": 633.905, "segment": 1, "tokens": 445, "exit": 0}
+{"event": "segment_start", "mono": 7562.985836092, "elapsed": 633.91, "segment": 2, "idle_gap": 0.006}
+{"event": "prefill_done", "mono": 7590.9860023, "elapsed": 661.911, "segment": 2, "line": "prompt: 68 tokens in 27.89 s"}
+{"event": "segment_end", "mono": 7876.311892207, "elapsed": 947.237, "segment": 2, "tokens": 445, "exit": 0}
+{"event": "segment_start", "mono": 7876.320406959, "elapsed": 947.245, "segment": 3, "idle_gap": 0.009}
+{"event": "prefill_done", "mono": 7904.519254477, "elapsed": 975.444, "segment": 3, "line": "prompt: 68 tokens in 28.09 s"}
+{"event": "segment_end", "mono": 8191.238994663, "elapsed": 1262.164, "segment": 3, "tokens": 445, "exit": 0}
+{"event": "segment_start", "mono": 8191.243989122, "elapsed": 1262.169, "segment": 4, "idle_gap": 0.006}
+{"event": "prefill_done", "mono": 8219.150716001, "elapsed": 1290.075, "segment": 4, "line": "prompt: 68 tokens in 27.80 s"}
+{"event": "segment_end", "mono": 8497.958087317, "elapsed": 1568.883, "segment": 4, "tokens": 445, "exit": 0}
+{"event": "segment_start", "mono": 8497.96410686, "elapsed": 1568.889, "segment": 5, "idle_gap": 0.007}
+{"event": "prefill_done", "mono": 8525.799575141, "elapsed": 1596.724, "segment": 5, "line": "prompt: 68 tokens in 27.73 s"}
+{"event": "segment_end", "mono": 8810.585886171, "elapsed": 1881.511, "segment": 5, "tokens": 445, "exit": 0}
+{"event": "segment_start", "mono": 8810.590596886, "elapsed": 1881.515, "segment": 6, "idle_gap": 0.005}
+{"event": "prefill_done", "mono": 8838.463155321, "elapsed": 1909.388, "segment": 6, "line": "prompt: 68 tokens in 27.76 s"}
+{"event": "segment_end", "mono": 9157.211512304, "elapsed": 2228.136, "segment": 6, "tokens": 445, "exit": 0}
+{"event": "segment_start", "mono": 9157.219860149, "elapsed": 2228.145, "segment": 7, "idle_gap": 0.009}
+{"event": "prefill_done", "mono": 9187.21126266, "elapsed": 2258.136, "segment": 7, "line": "prompt: 68 tokens in 29.88 s"}
+{"event": "segment_end", "mono": 9466.795709675, "elapsed": 2537.72, "segment": 7, "tokens": 445, "exit": 0}
+{"event": "segment_start", "mono": 9466.801704308, "elapsed": 2537.726, "segment": 8, "idle_gap": 0.007}
+{"event": "prefill_done", "mono": 9495.292276246, "elapsed": 2566.217, "segment": 8, "line": "prompt: 68 tokens in 28.38 s"}
+{"event": "segment_end", "mono": 9774.418234807, "elapsed": 2845.343, "segment": 8, "tokens": 445, "exit": 0}
+{"event": "segment_start", "mono": 9774.423399563, "elapsed": 2845.348, "segment": 9, "idle_gap": 0.006}
+{"event": "prefill_done", "mono": 9802.444280296, "elapsed": 2873.369, "segment": 9, "line": "prompt: 68 tokens in 27.91 s"}
+{"event": "segment_end", "mono": 10081.33475388, "elapsed": 3152.259, "segment": 9, "tokens": 445, "exit": 0}
+{"event": "segment_start", "mono": 10081.342942865, "elapsed": 3152.268, "segment": 10, "idle_gap": 0.009}
+{"event": "prefill_done", "mono": 10109.40422868, "elapsed": 3180.329, "segment": 10, "line": "prompt: 68 tokens in 27.95 s"}
+{"event": "segment_end", "mono": 10394.626705777, "elapsed": 3465.551, "segment": 10, "tokens": 445, "exit": 0}
+{"event": "segment_start", "mono": 10394.631971877, "elapsed": 3465.557, "segment": 11, "idle_gap": 0.006}
+{"event": "prefill_done", "mono": 10422.632134832, "elapsed": 3493.557, "segment": 11, "line": "prompt: 68 tokens in 27.89 s"}
+{"event": "segment_end", "mono": 10530.707503331, "elapsed": 3601.632, "segment": 11, "tokens": 167, "exit": -15}
+{"event": "end", "mono": 10530.712345472, "elapsed": 3601.637, "reason": "completed", "state": {"mono": 10530.710691383, "wall": 1798676817.885038, "freq": "416000 638631\n780000 18473\n1014000 9091\n1196000 4803\n1404000 7549\n1508000 4262\n1612000 3968\n1716000 4404\n1794000 4028\n1898000 10305\n1950000 5881\n2002000 341563\n", "cap": "state0\t10529667\nstate1\t0\nstate2\t0\nstate3\t0\nstate4\t0\nstate5\t0\nstate6\t0\nstate7\t0\nstate8\t0\nstate9\t0\nstate10\t0\nstate11\t0\n", "cap_trans": "0\n", "temps": {"npu_thermal_zone": 37.324, "cpub_thermal_zone": 35.588, "cpul_thermal_zone": 35.03, "ddr_thermal_zone": 37.882, "gpu_thermal_zone": 36.58}, "mem": {"MemTotal": 12164404, "MemFree": 7178772, "MemAvailable": 11601412, "Buffers": 20728, "Cached": 4569668, "SwapCached": 0, "Active": 4359160, "Inactive": 357400, "Active(anon)": 25532, "Inactive(anon)": 191156, "Active(file)": 4333628, "Inactive(file)": 166244, "Unevictable": 0, "Mlocked": 0, "SwapTotal": 6082200, "SwapFree": 5958808, "Dirty": 4, "Writeback": 0, "AnonPages": 126120, "Mapped": 59560, "Shmem": 90524, "KReclaimable": 46136, "Slab": 97376, "SReclaimable": 46136, "SUnreclaim": 51240, "KernelStack": 4160, "PageTables": 3720, "SecPageTables": 0, "NFS_Unstable": 0, "Bounce": 0, "WritebackTmp": 0, "CommitLimit": 12164400, "Committed_AS": 1109496, "VmallocTotal": 257687552, "VmallocUsed": 47744, "VmallocChunk": 0, "Percpu": 3008, "CmaTotal": 16384, "CmaFree": 9472, "HugePages_Total": 0, "HugePages_Free": 0, "HugePages_Rsvd": 0, "HugePages_Surp": 0, "Hugepagesize": 2048, "Hugetlb": 0}}}
+{"event": "closed", "mono": 10591.259454211, "elapsed": 3662.184}

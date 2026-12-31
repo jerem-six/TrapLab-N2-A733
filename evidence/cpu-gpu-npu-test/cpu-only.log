@@ -1,0 +1,69 @@
+cwd .
+cmd CPUS=6,7 OMP_NUM_THREADS=2 N2_PREFAULT=0  src/build/n2run models/neutrino-2-server.weights assets --ids 200002 --ngen 3 --logits logits.f32
+5659f11d4565cd7db6158f455be68c3b9e0c1bf78558906f17011ee9fcf9910b  src/build/n2run
+
+open and state: 0.09 s, peak 154 MB
+visit  0 layer  0: load 0.00 attn 0.00 moe 0.04 total 0.05 s, peak 241 MB
+visit  1 layer  1: load 0.00 attn 0.00 moe 0.04 total 0.05 s, peak 326 MB
+visit  2 layer  2: load 0.00 attn 0.00 moe 0.04 total 0.05 s, peak 411 MB
+visit  3 layer  3: load 0.00 attn 0.00 moe 0.04 total 0.05 s, peak 497 MB
+visit  4 layer  4: load 0.00 attn 0.01 moe 0.04 total 0.05 s, peak 583 MB
+visit  5 layer  5: load 0.00 attn 0.01 moe 0.04 total 0.05 s, peak 670 MB
+visit  6 layer  6: load 0.00 attn 0.01 moe 0.04 total 0.05 s, peak 760 MB
+visit  7 layer  7: load 0.00 attn 0.00 moe 0.04 total 0.05 s, peak 848 MB
+visit  8 layer  8: load 0.00 attn 0.00 moe 0.04 total 0.05 s, peak 938 MB
+visit  9 layer  9: load 0.00 attn 0.00 moe 0.04 total 0.05 s, peak 1029 MB
+visit 10 layer 10: load 0.00 attn 0.00 moe 0.04 total 0.05 s, peak 1118 MB
+visit 11 layer 11: load 0.00 attn 0.01 moe 0.04 total 0.05 s, peak 1210 MB
+visit 12 layer 12: load 0.00 attn 0.01 moe 0.04 total 0.05 s, peak 1301 MB
+visit 13 layer 13: load 0.00 attn 0.00 moe 0.04 total 0.05 s, peak 1391 MB
+visit 14 layer 14: load 0.00 attn 0.00 moe 0.04 total 0.05 s, peak 1484 MB
+visit 15 layer 15: load 0.00 attn 0.00 moe 0.04 total 0.05 s, peak 1574 MB
+visit 16 layer 16: load 0.00 attn 0.00 moe 0.04 total 0.05 s, peak 1665 MB
+visit 17 layer 17: load 0.00 attn 0.00 moe 0.04 total 0.05 s, peak 1757 MB
+visit 18 layer  6: load 0.00 attn 0.00 moe 0.02 total 0.03 s, peak 1794 MB
+visit 19 layer  7: load 0.00 attn 0.00 moe 0.02 total 0.03 s, peak 1821 MB
+visit 20 layer  8: load 0.00 attn 0.00 moe 0.02 total 0.02 s, peak 1840 MB
+visit 21 layer  9: load 0.00 attn 0.00 moe 0.02 total 0.03 s, peak 1866 MB
+visit 22 layer 10: load 0.00 attn 0.00 moe 0.01 total 0.02 s, peak 1875 MB
+visit 23 layer 11: load 0.00 attn 0.00 moe 0.02 total 0.03 s, peak 1902 MB
+visit 24 layer 12: load 0.00 attn 0.00 moe 0.01 total 0.02 s, peak 1912 MB
+visit 25 layer 13: load 0.00 attn 0.00 moe 0.02 total 0.02 s, peak 1930 MB
+visit 26 layer 14: load 0.00 attn 0.00 moe 0.02 total 0.02 s, peak 1956 MB
+visit 27 layer 15: load 0.00 attn 0.00 moe 0.03 total 0.03 s, peak 2002 MB
+visit 28 layer 16: load 0.00 attn 0.00 moe 0.02 total 0.03 s, peak 2038 MB
+visit 29 layer 17: load 0.00 attn 0.00 moe 0.02 total 0.03 s, peak 2076 MB
+visit 30 layer  6: load 0.00 attn 0.00 moe 0.01 total 0.01 s, peak 2076 MB
+visit 31 layer  7: load 0.00 attn 0.00 moe 0.02 total 0.02 s, peak 2094 MB
+visit 32 layer  8: load 0.00 attn 0.00 moe 0.02 total 0.02 s, peak 2112 MB
+visit 33 layer  9: load 0.00 attn 0.00 moe 0.02 total 0.02 s, peak 2130 MB
+visit 34 layer 10: load 0.00 attn 0.00 moe 0.01 total 0.01 s, peak 2130 MB
+visit 35 layer 11: load 0.00 attn 0.00 moe 0.02 total 0.02 s, peak 2148 MB
+visit 36 layer 12: load 0.00 attn 0.00 moe 0.01 total 0.02 s, peak 2157 MB
+visit 37 layer 13: load 0.00 attn 0.00 moe 0.02 total 0.02 s, peak 2175 MB
+visit 38 layer 14: load 0.00 attn 0.00 moe 0.02 total 0.02 s, peak 2201 MB
+visit 39 layer 15: load 0.00 attn 0.00 moe 0.02 total 0.02 s, peak 2218 MB
+visit 40 layer 16: load 0.00 attn 0.00 moe 0.02 total 0.02 s, peak 2244 MB
+visit 41 layer 17: load 0.00 attn 0.00 moe 0.02 total 0.03 s, peak 2280 MB
+visit 42 layer 18: load 0.00 attn 0.00 moe 0.04 total 0.04 s, peak 2366 MB
+visit 43 layer 19: load 0.00 attn 0.00 moe 0.04 total 0.04 s, peak 2452 MB
+visit 44 layer 20: load 0.00 attn 0.00 moe 0.04 total 0.04 s, peak 2539 MB
+visit 45 layer 21: load 0.00 attn 0.00 moe 0.04 total 0.04 s, peak 2627 MB
+visit 46 layer 22: load 0.00 attn 0.00 moe 0.04 total 0.05 s, peak 2714 MB
+visit 47 layer 23: load 0.00 attn 0.01 moe 0.04 total 0.05 s, peak 2802 MB
+N3 rot 0.013 hit 0.121 miss 1.216 act 0.009 router 0.006 head 0.214 attention 0.201 mix+gates 0.028
+prompt: 1 tokens in 1.89 s
+token 0: id 12 logit 24.9025
+N3 rot 0.012 hit 0.213 miss 0.739 act 0.009 router 0.005 head 0.080 attention 0.167 mix+gates 0.028
+cache policy 1: hits 134 misses 250
+step 1: 1.27 s
+token 1: id 1642 logit 22.1307
+N3 rot 0.012 hit 0.216 miss 0.737 act 0.009 router 0.005 head 0.080 attention 0.170 mix+gates 0.028
+cache policy 1: hits 235 misses 149
+step 2: 1.27 s
+token 2: id 11 logit 25.3495
+N3 rot 0.012 hit 0.249 miss 0.549 act 0.009 router 0.005 head 0.080 attention 0.168 mix+gates 0.029
+cache policy 1: hits 238 misses 146
+step 3: 1.11 s
+token 3: id 149880 logit 27.4841
+peak resident memory: 6838 MB

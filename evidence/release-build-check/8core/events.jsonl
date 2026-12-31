@@ -1,0 +1,5 @@
+{"event": "start", "mono": 19377.576096093, "elapsed": 0.0}
+{"event": "segment_start", "mono": 19377.578425304, "elapsed": 0.002, "segment": 0}
+{"event": "prefill_done", "mono": 19405.564296393, "elapsed": 27.988, "segment": 0, "line": "prompt: 68 tokens in 27.88 s"}
+{"event": "segment_end", "mono": 19446.796179417, "elapsed": 69.22, "segment": 0, "tokens": 64, "exit": 0}
+{"event": "end", "mono": 19446.796451917, "elapsed": 69.22, "reason": "completed"}

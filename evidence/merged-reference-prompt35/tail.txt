@@ -1,0 +1,1 @@
+[rc=0 31s, 63->max 86C, A76 mean 2002 min 2002 MHz, throttle state max 0]
